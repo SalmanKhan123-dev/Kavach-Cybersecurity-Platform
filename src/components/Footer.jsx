@@ -5,7 +5,7 @@ const Footer = () => {
 
         <div>
          <p className="font-semibold text-slate-900 dark:text-white">
-            Cyber<span className="text-cyan-400">Safe</span>
+            Kav<span className="text-cyan-400">aCh</span>
           </p>
 
           <p className="mt-1 text-sm text-slate-500">
