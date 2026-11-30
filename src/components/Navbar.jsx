@@ -8,8 +8,8 @@ import {
   X,
 } from "lucide-react";
 import { useState } from "react";
-import { useTheme } from "../context/ThemeContext";
-import { useLanguage } from "../context/LanguageContext";
+import { useTheme } from "../hooks/useTheme";
+import { useLanguage } from "../hooks/useLanguage";
 import translations from "../data/translations";
 
 const Navbar = () => {

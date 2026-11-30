@@ -38,14 +38,14 @@ class MultiHeadSelfAttention(nn.Module):
 
 class KavachNet1M(nn.Module):
     """
-    Kavach-Net-1M: Dedicated ~1.14M Parameter Cybersecurity Deep Learning Architecture.
+    Kavach-Net-1M: Dedicated ~1.34M Parameter Cybersecurity Deep Learning Architecture.
     
     Trained for multi-task operations:
-      - Head A: Intent & Security Topic Classification (43 classes)
+      - Head A: Intent & Security Topic Classification (41 classes)
       - Head B: Threat Severity & Phishing Risk Regression (0.0 - 1.0)
       - Head C: Normalized Semantic Vectors (128-dim) for RAG retrieval
     """
-    def __init__(self, vocab_size=4096, embed_dim=128, hidden_dim=128, num_classes=43):
+    def __init__(self, vocab_size=4096, embed_dim=128, hidden_dim=128, num_classes=41):
         super().__init__()
         self.vocab_size = vocab_size
         self.embed_dim = embed_dim

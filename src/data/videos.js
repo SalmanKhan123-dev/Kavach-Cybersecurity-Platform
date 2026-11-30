@@ -1,4 +1,28 @@
-const videos = [
+const getYouTubeThumbnail = (videoUrl) => {
+  try {
+    const url = new URL(videoUrl);
+    const host = url.hostname.replace(/^www\./, "");
+    let videoId = null;
+
+    if (host === "youtu.be") {
+      videoId = url.pathname.slice(1).split("/")[0];
+    } else if (["youtube.com", "m.youtube.com", "youtube-nocookie.com"].includes(host)) {
+      if (url.pathname === "/watch") {
+        videoId = url.searchParams.get("v");
+      } else {
+        videoId = url.pathname.match(/^\/(?:embed|shorts|live)\/([^/]+)/)?.[1];
+      }
+    }
+
+    return videoId && /^[\w-]{11}$/.test(videoId)
+      ? `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`
+      : "/thumbnails/cybersecurity-placeholder.jpg";
+  } catch {
+    return "/thumbnails/cybersecurity-placeholder.jpg";
+  }
+};
+
+const rawVideos = [
   {
     id: 1,
     title: {
@@ -12,7 +36,7 @@ const videos = [
     category: "OTP Fraud",
     difficulty: "Easy",
     duration: "2:18",
-    thumbnail: "/thumbnails/phishing.jpg",
+    thumbnail: "/thumbnails/cybersecurity-placeholder.jpg",
     video: "https://youtu.be/Y8z67bi1i2A?si=jA0fPuHoCABkH-so",
   },
 
@@ -203,5 +227,10 @@ const videos = [
     video: "https://youtu.be/AF_1E_5SfXg?si=5OWa5IuL6D_xlk9e",
   },
 ];
+
+const videos = rawVideos.map((item) => ({
+  ...item,
+  thumbnail: getYouTubeThumbnail(item.video) || item.thumbnail || "/thumbnails/cybersecurity-placeholder.jpg",
+}));
 
 export default videos;

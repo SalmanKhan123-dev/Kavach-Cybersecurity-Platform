@@ -1,33 +1,40 @@
+import { lazy, Suspense } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
-import Home from "./pages/Home";
-import Awareness from "./pages/Awareness";
-import Challenges from "./pages/Challenges";
-import Assessment from "./pages/Assessment";
-import Chatbot from "./pages/Chatbot";
+const Home = lazy(() => import("./pages/Home"));
+const Awareness = lazy(() => import("./pages/Awareness"));
+const Challenges = lazy(() => import("./pages/Challenges"));
+const Assessment = lazy(() => import("./pages/Assessment"));
+const Chatbot = lazy(() => import("./pages/Chatbot"));
+
+const PageLoader = () => (
+  <div className="flex min-h-[60vh] items-center justify-center">
+    <div className="h-8 w-8 animate-spin rounded-full border-2 border-cyan-500 border-t-transparent" />
+  </div>
+);
 
 const App = () => {
   return (
     <BrowserRouter>
       <div className="min-h-screen bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
-
         <Navbar />
 
         <main>
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/awareness" element={<Awareness />} />
-            <Route path="/challenges" element={<Challenges />} />
-            <Route path="/assessment" element={<Assessment />} />
-            <Route path="/chatbot" element={<Chatbot />} />
-          </Routes>
+          <Suspense fallback={<PageLoader />}>
+            <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/awareness" element={<Awareness />} />
+              <Route path="/challenges" element={<Challenges />} />
+              <Route path="/assessment" element={<Assessment />} />
+              <Route path="/chatbot" element={<Chatbot />} />
+            </Routes>
+          </Suspense>
         </main>
 
         <Footer />
-
       </div>
     </BrowserRouter>
   );
