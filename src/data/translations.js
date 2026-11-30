@@ -39,11 +39,23 @@ const translations = {
     "Face realistic fraud and scam scenarios and learn how to identify dangerous situations.",
   takeChallenge: "Take a challenge",
 
-  aiTitle: "AI Security Assistant",
-  aiDescription:
-    "Ask cybersecurity questions and get guidance from the AI security assistant.",
-  askAI: "Ask AI",
-},
+      aiTitle: "AI Security Assistant",
+      aiDescription:
+        "Ask cybersecurity questions and get guidance from the AI security assistant.",
+      askAI: "Ask AI",
+      readinessLabel: "Cyber Readiness",
+      videosLabel: "Videos",
+      assessmentsLabel: "Topics Passed",
+      challengesLabel: "Simulators",
+      resetProgress: "Reset Progress",
+      badges: {
+        "first-lesson": "First Lesson",
+        "video-master": "Video Master",
+        "quiz-starter": "Quiz Starter",
+        "cyber-defender": "Cyber Defender",
+        "scam-buster": "Scam Buster",
+      },
+    },
     awareness: {
       badge: "LEARN • WATCH • PROTECT",
       title: "Cybersecurity Awareness",
@@ -54,18 +66,37 @@ const translations = {
       watch: "Watch",
       completed: "Completed",
       complete: "Mark as Completed",
+      unmarkComplete: "Mark as Unwatched",
+      allStatus: "All Lessons",
+      unwatchedStatus: "Remaining",
+      completedStatus: "Completed",
       noResults: "No videos found",
       noResultsText:
         "Try changing your search or selecting another category.",
       trainingLibrary: "Training Library",
       learningResources: "learning resources",
       completedText: "completed",
+      categories: {
+        Phishing: "Phishing",
+        "OTP Fraud": "OTP Fraud",
+        "Banking Fraud": "Banking Fraud",
+        "UPI Fraud": "UPI Fraud",
+        Passwords: "Passwords",
+        "Social Engineering": "Social Engineering",
+        "Fake Websites": "Fake Websites",
+        "Shopping Fraud": "Shopping Fraud",
+        "Network Security": "Network Security",
+        "Job Scams": "Job Scams",
+        "QR Scams": "QR Scams",
+        "Social Media": "Social Media",
+        Malware: "Malware",
+      },
     },
 
     assessment: {
       badge: "CYBERSECURITY ASSESSMENT",
       title: "Test Your Cyber Awareness",
-      chooseCategory: "Choose a topic to take its 10-question assessment.",
+      chooseCategory: "Choose a topic to take its 10-question assessment, or try the mixed challenge.",
 
       submit: "Submit Answer",
       next: "Next Question",
@@ -76,7 +107,9 @@ const translations = {
       correct: "Correct!",
       incorrect: "Not quite right",
 
-      tryAgain: "Try Again",
+      tryAgain: "Back to Topics",
+      retakeSame: "Retake Topic",
+      backToTopics: "All Topics",
 
       correctLabel: "Correct",
       incorrectLabel: "Incorrect",
@@ -93,6 +126,18 @@ const translations = {
       hard: "Hard",
 
       questionOf: "Question",
+      mixedBadge: "FULL SIMULATION",
+      mixedTitle: "Mixed Cybersecurity Assessment",
+      mixedDescription: "Test yourself with 20 randomized scenarios drawn across all 11 threat domains.",
+      startMixed: "Start 20-Question Mixed Test",
+      difficultyFilter: "Difficulty",
+      allDifficulties: "All",
+      bestScore: "Best",
+      attempts: "Attempts",
+      reviewTitle: "Question-by-Question Review",
+      yourAnswer: "Your Answer",
+      correctAnswer: "Correct Answer",
+      keyboardHint: "Tip: Press A–D (or 1–4) to choose, Enter to submit/continue",
     },
 
     challenges: {
@@ -180,6 +225,18 @@ const translations = {
   aiDescription:
     "साइबर सुरक्षा से जुड़े सवाल पूछें और AI सुरक्षा सहायक से मार्गदर्शन प्राप्त करें।",
   askAI: "AI से पूछें",
+  readinessLabel: "साइबर तैयारी स्कोर",
+  videosLabel: "वीडियो",
+  assessmentsLabel: "पास विषय",
+  challengesLabel: "सिम्युलेटर",
+  resetProgress: "प्रगति रीसेट करें",
+  badges: {
+    "first-lesson": "पहला पाठ",
+    "video-master": "वीडियो मास्टर",
+    "quiz-starter": "क्विज़ शुरुआत",
+    "cyber-defender": "साइबर रक्षक",
+    "scam-buster": "स्कैम बस्टर",
+  },
 },
 
     awareness: {
@@ -193,6 +250,10 @@ const translations = {
       watch: "देखें",
       completed: "पूरा हुआ",
       complete: "पूरा हुआ चिन्हित करें",
+      unmarkComplete: "अपूर्ण चिन्हित करें",
+      allStatus: "सभी पाठ",
+      unwatchedStatus: "शेष",
+      completedStatus: "पूरे हुए",
 
       noResults: "कोई वीडियो नहीं मिला",
       noResultsText:
@@ -201,12 +262,27 @@ const translations = {
       trainingLibrary: "प्रशिक्षण लाइब्रेरी",
       learningResources: "सीखने के संसाधन",
       completedText: "पूरा हुआ",
+      categories: {
+        Phishing: "फिशिंग",
+        "OTP Fraud": "OTP धोखाधड़ी",
+        "Banking Fraud": "बैंकिंग धोखाधड़ी",
+        "UPI Fraud": "UPI धोखाधड़ी",
+        Passwords: "पासवर्ड",
+        "Social Engineering": "सोशल इंजीनियरिंग",
+        "Fake Websites": "नकली वेबसाइट",
+        "Shopping Fraud": "शॉपिंग धोखाधड़ी",
+        "Network Security": "नेटवर्क सुरक्षा",
+        "Job Scams": "जॉब स्कैम",
+        "QR Scams": "QR स्कैम",
+        "Social Media": "सोशल मीडिया",
+        Malware: "मैलवेयर",
+      },
     },
 
     assessment: {
       badge: "साइबर सुरक्षा मूल्यांकन",
       title: "अपनी साइबर जागरूकता जाँचें",
-      chooseCategory: "10 प्रश्नों वाला मूल्यांकन शुरू करने के लिए एक विषय चुनें।",
+      chooseCategory: "10 प्रश्नों वाला मूल्यांकन शुरू करने के लिए विषय चुनें, या मिश्रित परीक्षा दें।",
 
       submit: "उत्तर जमा करें",
       next: "अगला प्रश्न",
@@ -217,7 +293,9 @@ const translations = {
       correct: "सही!",
       incorrect: "उत्तर सही नहीं है",
 
-      tryAgain: "फिर से प्रयास करें",
+      tryAgain: "सभी विषयों पर लौटें",
+      retakeSame: "विषय दोबारा दें",
+      backToTopics: "सभी विषय",
 
       correctLabel: "सही",
       incorrectLabel: "गलत",
@@ -234,6 +312,18 @@ const translations = {
       hard: "कठिन",
 
       questionOf: "प्रश्न",
+      mixedBadge: "पूर्ण सिमुलेशन",
+      mixedTitle: "मिश्रित साइबर सुरक्षा मूल्यांकन",
+      mixedDescription: "सभी 11 खतरे के क्षेत्रों से चुने गए 20 रैंडम परिदृश्यों के साथ खुद को परखें।",
+      startMixed: "20-प्रश्नों की मिश्रित परीक्षा शुरू करें",
+      difficultyFilter: "कठिनाई स्तर",
+      allDifficulties: "सभी",
+      bestScore: "सर्वश्रेष्ठ",
+      attempts: "प्रयास",
+      reviewTitle: "प्रश्न-दर-प्रश्न समीक्षा",
+      yourAnswer: "आपका उत्तर",
+      correctAnswer: "सही उत्तर",
+      keyboardHint: "सुझाव: चुनने के लिए A–D (या 1–4) दबाएं, आगे बढ़ने के लिए Enter दबाएं",
     },
 
     challenges: {

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Kavach Hero Banner](public/thumbnails/phishing.jpg)
+![Kavach Hero Banner](public/thumbnails/cybersecurity-placeholder.jpg)
 
 **An interactive, bilingual, and privacy-preserving cybersecurity training platform powered by a dedicated 1-Million Parameter local AI engine.**
 

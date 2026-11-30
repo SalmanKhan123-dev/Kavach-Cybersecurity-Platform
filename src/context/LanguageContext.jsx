@@ -1,6 +1,5 @@
-import { createContext, useContext, useState } from "react";
-
-const LanguageContext = createContext();
+import { useState } from "react";
+import { LanguageContext } from "./contexts";
 
 const readStoredLanguage = () => {
   if (typeof window === "undefined" || !window.localStorage) {
@@ -40,5 +39,3 @@ export const LanguageProvider = ({ children }) => {
     </LanguageContext.Provider>
   );
 };
-
-export const useLanguage = () => useContext(LanguageContext);

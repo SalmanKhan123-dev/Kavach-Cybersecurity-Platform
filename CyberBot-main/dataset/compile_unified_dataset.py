@@ -2,6 +2,7 @@ import json
 import csv
 import re
 from pathlib import Path
+from hindi_translations import HINDI_INTENT_DATA
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -10,7 +11,7 @@ TAG_MERGES = {
     "kavach_phishing": "phishing_basics",
     "kavach_passwords": "password_security",
     "kavach_social_engineering": "social_engineering",
-    "kavach_public_wifi": "public_wifi"
+    "kavach_public_wifi": "public_wifi",
 }
 
 # Extensive common typos, definition queries, and conversational variants
@@ -29,17 +30,17 @@ ADDITIONAL_PATTERNS = {
         "explain malware", "types of malware", "how does malware spread", "malwear definition",
         "trojan vs virus", "spyware definition", "what does malware do", "मैलवेयर क्या है"
     ],
-    "ransomware_recovery": [
+    "ransomware": [
         "what is ransomware", "what is ransomeware", "what is ransome", "define ransomware",
         "explain ransomware", "how ransomware attacks work", "how does ransomware encrypt files",
         "what is a ransom note", "रैनसमवेयर क्या है"
     ],
-    "password_security": [
+    "password_hygiene": [
         "what is a strong password", "how to create a strong password", "password security tips",
         "what is a passphrase", "password manager definition", "why unique passwords matter",
         "पासवर्ड सुरक्षा क्या है", "मजबूत पासवर्ड कैसे बनाएं"
     ],
-    "2fa_mfa": [
+    "multi_factor_authentication": [
         "what is 2fa", "what is mfa", "what is two factor authentication", "what are passkeys",
         "why use 2fa", "how does mfa protect accounts", "2fa vs mfa", "एमएफए क्या है"
     ],
@@ -47,7 +48,7 @@ ADDITIONAL_PATTERNS = {
         "what is social engineering", "define social engineering", "social engineering attacks",
         "pretexting and baiting", "human hacking definition", "सोशल इंजीनियरिंग क्या है"
     ],
-    "public_wifi": [
+    "public_wifi_risks": [
         "what are public wifi risks", "is public wifi safe", "what is an evil twin attack",
         "public wifi dangers", "using vpn on public wifi", "सार्वजनिक वाईफाई के खतरे"
     ],
@@ -192,6 +193,22 @@ def compile_dataset():
                 else:
                     if p not in intent_map[tag]["patterns_en"]:
                         intent_map[tag]["patterns_en"].append(p)
+
+    # 3b. Inject complete Hindi translations across all intents
+    for tag, hi_data in HINDI_INTENT_DATA.items():
+        if tag in intent_map:
+            target = intent_map[tag]
+            for p in hi_data.get("patterns_hi", []):
+                if p not in target["patterns_hi"]:
+                    target["patterns_hi"].append(p)
+            if hi_data.get("summary_hi") and not target.get("summary_hi"):
+                target["summary_hi"] = hi_data["summary_hi"]
+            if hi_data.get("action_steps_hi") and not target.get("action_steps_hi"):
+                target["action_steps_hi"] = hi_data["action_steps_hi"]
+            if hi_data.get("pro_tip_hi") and not target.get("pro_tip_hi"):
+                target["pro_tip_hi"] = hi_data["pro_tip_hi"]
+            if hi_data.get("summary_hi") and not target.get("responses_hi"):
+                target["responses_hi"] = [hi_data["summary_hi"]]
 
     # 4. Ingest CTDAPD Dataset stats
     telemetry_stats = {"attack_vectors": {}, "malware_types": {}, "total_records": 0}

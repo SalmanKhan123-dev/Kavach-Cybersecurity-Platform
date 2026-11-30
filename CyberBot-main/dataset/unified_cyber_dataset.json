@@ -23,24 +23,38 @@
         "Start",
         "Help me"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "नमस्ते",
+        "हैलो",
+        "हाय",
+        "प्रणाम",
+        "शुरू करें",
+        "कवच मदद"
+      ],
       "summary_en": "Welcome to CyberBot, your dedicated AI Cybersecurity Awareness Trainer.",
-      "summary_hi": "",
+      "summary_hi": "कवच (Kavach) AI साइबर सुरक्षा प्रशिक्षण सहायक में आपका स्वागत है।",
       "action_steps_en": [
         "Ask any question about online safety, phishing, passwords, or ransomware.",
         "Type 'quiz' to test your cybersecurity knowledge with interactive scenario questions.",
         "Paste an email or message snippet to analyze it for phishing red flags.",
         "Type 'emergency' if you think your account or device was recently compromised."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "ऑनलाइन सुरक्षा, फ़िशिंग, पासवर्ड, UPI या रैनसमवेयर से जुड़ा कोई भी प्रश्न पूछें।",
+        "इंटरैक्टिव साइबर सुरक्षा क्विज़ शुरू करने के लिए 'quiz' लिखें।",
+        "फ़िशिंग संकेतों की जांच के लिए संदिग्ध ईमेल या SMS पेस्ट करें।",
+        "यदि आपका खाता या डिवाइस हैक होने का संदेह हो, तो तुरंत अपनी स्थिति बताएं।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Hello! I am CyberBot, your cybersecurity awareness trainer. Ask me about phishing, malware, passwords, safe browsing, or type 'quiz' to test your skills!",
         "Greetings! I'm here to help you strengthen your digital defenses. What cybersecurity topic or challenge can we explore today?"
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "कवच (Kavach) AI साइबर सुरक्षा प्रशिक्षण सहायक में आपका स्वागत है।"
+      ],
       "pro_tip_en": "Cybersecurity isn't about knowing complex technical jargon—it is about building daily habits of verification and caution.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "साइबर सुरक्षा केवल कठिन तकनीकी शब्द जानने से नहीं, बल्कि रोज़ाना जांच और सतर्कता की आदत से आती है।",
       "default_risk": 0.25
     },
     {
@@ -54,9 +68,14 @@
         "Explain your capabilities",
         "What topics do you know?"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "आप क्या कर सकते हैं",
+        "कवच क्या करता है",
+        "मदद",
+        "फीचर्स बताएं"
+      ],
       "summary_en": "CyberBot is a 100% locally-trained cybersecurity awareness assistant designed to train employees and individuals on modern digital threats.",
-      "summary_hi": "",
+      "summary_hi": "कवच AI एक 100% स्थानीय (Offline) साइबर सुरक्षा सहायक है जो आधुनिक डिजिटल खतरों से बचाव सिखाता है।",
       "action_steps_en": [
         "Identify Phishing & Social Engineering tactics (emails, SMS, phone calls).",
         "Explain Password security, Passkeys, and Multi-Factor Authentication (MFA).",
@@ -64,14 +83,22 @@
         "Simulate interactive cybersecurity quizzes and knowledge evaluations.",
         "Analyze suspicious message snippets for urgency, impersonation, and spoofed domains."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "फ़िशिंग और सोशल इंजीनियरिंग (ईमेल, SMS, फर्जी कॉल) के तरीकों की पहचान करना।",
+        "मजबूत पासवर्ड, पासकीज़ (Passkeys) और मल्टी-फैक्टर ऑथेंटिकेशन (MFA) समझाना।",
+        "सक्रिय साइबर हमले या धोखाधड़ी के समय तुरंत उठाए जाने वाले कदम बताना।",
+        "अंग्रेजी और हिंदी में इंटरैक्टिव साइबर क्विज़ का अभ्यास कराना।",
+        "संदिग्ध ईमेल या संदेशों में छिपे खतरनाक संकेतों का विश्लेषण करना।"
+      ],
       "red_flags": [],
       "responses_en": [
         "I am your local cybersecurity coach! I can guide you through threat prevention, analyze suspicious messages, train you with interactive quizzes, and provide incident response checklists."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "कवच AI एक 100% स्थानीय (Offline) साइबर सुरक्षा सहायक है जो आधुनिक डिजिटल खतरों से बचाव सिखाता है।"
+      ],
       "pro_tip_en": "I run 100% locally on your machine—your questions and text are never sent to third-party cloud servers.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "मैं पूरी तरह आपके कंप्यूटर पर स्थानीय रूप से चलता हूँ—आपका कोई भी डेटा बाहरी क्लाउड सर्वर पर नहीं भेजा जाता।",
       "default_risk": 0.25
     },
     {
@@ -137,10 +164,13 @@
         "काम पर मिले संदिग्ध फ़िशिंग संदेश के साथ क्या करें?",
         "फ़िशिंग क्या है",
         "फ़िशिंग का मतलब क्या है",
-        "फ़िशिंग कैसे होती है"
+        "फ़िशिंग कैसे होती है",
+        "फ़िशिंग ईमेल कैसे पहचानें",
+        "फिशिंग से कैसे बचें",
+        "नकली ईमेल की पहचान"
       ],
       "summary_en": "Phishing is a deceptive social engineering attack where cybercriminals impersonate reputable organizations or colleagues to steal credentials, money, or sensitive data.",
-      "summary_hi": "",
+      "summary_hi": "फ़िशिंग एक सोशल इंजीनियरिंग हमला है जिसमें साइबर अपराधी बैंक, कंपनी या सहकर्मी का रूप लेकर पासवर्ड, OTP या पैसे चुराने की कोशिश करते हैं।",
       "action_steps_en": [
         "Inspect the sender's actual email address (not just the display name) for typosquatting (e.g., @micros0ft.com or @paypal-security-alert.net).",
         "Look for artificial urgency ('Account suspended in 24 hours!', 'Immediate wire transfer required').",
@@ -148,7 +178,13 @@
         "Never open unsolicited attachments, especially archives (.zip, .rar, .iso) or macro-enabled documents.",
         "Verify suspicious requests via a secondary, trusted communication channel (call the person or visit the official website directly)."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "प्रेषक का पूरा ईमेल पता जांचें, केवल डिस्प्ले नाम पर भरोसा न करें (जैसे paypa1.com जैसे नकली डोमेन)।",
+        "जल्दबाजी या डर पैदा करने वाले संदेशों ('24 घंटे में खाता बंद होगा') से सावधान रहें।",
+        "किसी भी लिंक पर क्लिक करने से पहले उस पर माउस ले जाकर असली URL देखें।",
+        "अनजान या अनपेक्षित अटैचमेंट (.zip, .exe, .iso या मैक्रो फ़ाइलें) कभी न खोलें।",
+        "संदिग्ध अनुरोध की पुष्टि आधिकारिक ऐप, वेबसाइट या ज्ञात फोन नंबर से स्वयं करें।"
+      ],
       "red_flags": [
         "Generic greetings ('Dear Customer') when they should know your name.",
         "Urgent threats of account closure, legal action, or fines.",
@@ -181,7 +217,7 @@
         "रिपोर्ट करने से सुरक्षा टीम मिलते-जुलते संदेश रोककर दूसरों को सुरक्षित कर सकती है।"
       ],
       "pro_tip_en": "When in doubt, never click the email link. Open your browser, type the official website URL manually, and log in from there.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "संदेह होने पर कभी ईमेल के लिंक पर क्लिक न करें—ब्राउज़र में आधिकारिक वेबसाइट स्वयं खोलकर लॉगिन करें।",
       "default_risk": 0.7
     },
     {
@@ -196,16 +232,25 @@
         "Difference between phishing and spear phishing",
         "Whale phishing"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "स्पीयर फ़िशिंग क्या है",
+        "व्हेलिंग अटैक क्या होता है",
+        "टारगेटेड फ़िशिंग"
+      ],
       "summary_en": "Spear phishing is a highly targeted attack where adversaries research a specific individual or company (using LinkedIn, social media, or company websites) to craft convincing, personalized lures. Whaling specifically targets senior executives, directors, or finance personnel.",
-      "summary_hi": "",
+      "summary_hi": "स्पीयर फ़िशिंग एक लक्षित हमला है जिसमें हमलावर सोशल मीडिया या कंपनी की जानकारी देखकर किसी विशेष व्यक्ति या अधिकारी (Whaling) के लिए व्यक्तिगत नकली संदेश बनाते हैं।",
       "action_steps_en": [
         "Be aware that attackers can cite your real job title, coworkers' names, and current projects.",
         "Establish dual-control out-of-band authorization for any financial transaction or vendor bank detail changes.",
         "Scrutinize requests coming from lookalike executive domains (e.g., ceo-office@company-corp.com instead of company.com).",
         "Limit the amount of sensitive business and organizational hierarchy data shared publicly on social media."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "ध्यान रखें कि हमलावर आपके पद, सहकर्मियों के नाम और मौजूदा प्रोजेक्ट का उल्लेख कर सकते हैं।",
+        "किसी भी बड़े भुगतान या वेंडर बैंक खाता बदलने के अनुरोध पर अलग फोन कॉल से दोहरी पुष्टि करें।",
+        "मिलते-जुलते कार्यकारी ईमेल डोमेन (जैसे ceo-office@company-corp.com) की बारीकी से जांच करें।",
+        "सोशल मीडिया पर कार्यस्थल से जुड़ी संवेदनशील जानकारी सीमित रखें।"
+      ],
       "red_flags": [
         "Emails claiming the CEO is in an 'urgent meeting' and cannot take phone calls.",
         "Requests to bypass standard purchase order or invoice verification protocols.",
@@ -214,9 +259,11 @@
       "responses_en": [
         "Spear phishing uses tailored personal information to lower your guard. Whaling targets executives and finance teams to execute fraudulent wire transfers. Always verify out-of-band using an established phone number."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "स्पीयर फ़िशिंग एक लक्षित हमला है जिसमें हमलावर सोशल मीडिया या कंपनी की जानकारी देखकर किसी विशेष व्यक्ति या अधिकारी (Whaling) के लिए व्यक्तिगत नकली संदेश बनाते हैं।"
+      ],
       "pro_tip_en": "If a high-level executive asks you to break normal security protocol, that urgency itself is the #1 indicator of spear phishing.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "यदि कोई वरिष्ठ अधिकारी सामान्य सुरक्षा नियम तोड़कर तुरंत भुगतान करने को कहे, तो यह स्पीयर फ़िशिंग का बड़ा संकेत है।",
       "default_risk": 0.7
     },
     {
@@ -233,16 +280,26 @@
         "IRS phone call scam",
         "Voice phishing"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "स्मिशिंग क्या है",
+        "विशिंग क्या है",
+        "फर्जी कॉल धोखाधड़ी",
+        "SMS स्कैम"
+      ],
       "summary_en": "Smishing is phishing conducted via SMS text messages, while Vishing is voice phishing conducted over phone calls or automated voice bots. Both aim to induce immediate panic.",
-      "summary_hi": "",
+      "summary_hi": "स्मिशिंग (Smishing) SMS संदेशों के ज़रिए और विशिंग (Vishing) फोन कॉल के ज़रिए होने वाली फ़िशिंग है, जिसका उद्देश्य घबराहट पैदा कर OTP या जानकारी निकलवाना होता है।",
       "action_steps_en": [
         "Never click links inside unexpected text messages—even if the sender claims to be USPS, UPS, your bank, or Netflix.",
         "Legitimate banks will NEVER call or text you demanding your one-time SMS verification passcode or debit card PIN.",
         "If someone calls claiming to be from IT support, law enforcement, or your bank, hang up immediately.",
         "Call the institution back using the official phone number printed on the back of your card or on their official website."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "अनपेक्षित SMS में आए डिलीवरी, बैंक या बिजली बिल लिंक पर कभी क्लिक न करें।",
+        "असली बैंक कभी फोन या SMS पर OTP, PIN या CVV नहीं मांगते।",
+        "यदि कोई पुलिस, बैंक या IT सपोर्ट बनकर दबाव डाले, तो तुरंत कॉल काट दें।",
+        "पुष्टि के लिए कार्ड के पीछे छपे या आधिकारिक वेबसाइट के नंबर पर स्वयं कॉल करें।"
+      ],
       "red_flags": [
         "Texts regarding 'Unclaimed package', 'Suspended debit card', or 'Overdue toll fees' containing shortened URLs.",
         "Callers with urgent or aggressive tones demanding immediate payment via gift cards or wire transfers.",
@@ -251,9 +308,11 @@
       "responses_en": [
         "Smishing (SMS) and Vishing (phone calls) exploit mobile convenience and urgency. Never click links in unprompted text messages and never read one-time passcodes over the phone."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "स्मिशिंग (Smishing) SMS संदेशों के ज़रिए और विशिंग (Vishing) फोन कॉल के ज़रिए होने वाली फ़िशिंग है, जिसका उद्देश्य घबराहट पैदा कर OTP या जानकारी निकलवाना होता है।"
+      ],
       "pro_tip_en": "Forward suspicious SMS messages to spam reporting code 7726 (SPAM) on major mobile carriers to help block the campaign.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "संदिग्ध धोखाधड़ी कॉल या संदेश की रिपोर्ट भारत में संचार साथी (chakshu) या 1930 पर करें।",
       "default_risk": 0.25
     },
     {
@@ -269,16 +328,25 @@
         "Fake executive email",
         "Payroll diversion scam"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "बिजनेस ईमेल कॉम्प्रोमाइज क्या है",
+        "BEC स्कैम",
+        "इनवॉइस फ्रॉड"
+      ],
       "summary_en": "Business Email Compromise (BEC) occurs when an attacker compromises a real corporate email account or spoofs a trusted vendor/executive to trick employees into transferring funds or revealing proprietary information.",
-      "summary_hi": "",
+      "summary_hi": "बिजनेस ईमेल कॉम्प्रोमाइज (BEC) में हमलावर कंपनी के ईमेल की नकल या हैक करके कर्मचारियों से नकली खाते में पैसे ट्रांसफर या गिफ्ट कार्ड खरीदने को कहते हैं।",
       "action_steps_en": [
         "Institute a strict policy: Any change in vendor banking details requires verbal voice confirmation with known contacts.",
         "Verify through a separate phone number already on file—never use the phone number provided in the suspect email.",
         "Flag and filter emails originating from external sources with 'External' email banners.",
         "Train staff to recognize the classic 'gift card request'—CEOs do not ask junior staff to buy Apple or Google Play gift cards."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "वेंडर बैंक विवरण बदलने के किसी भी ईमेल पर पहले से दर्ज विश्वसनीय नंबर पर कॉल करके पुष्टि करें।",
+        "संदिग्ध ईमेल में दिए गए नए फोन नंबर पर कभी भरोसा न करें।",
+        "बाहरी ईमेल पर 'External' चेतावनी बैनर सक्षम रखें।",
+        "असामान्य गिफ्ट कार्ड या गोपनीय वायर ट्रांसफर अनुरोधों को तुरंत रिपोर्ट करें।"
+      ],
       "red_flags": [
         "Sudden change of remittance bank accounts to overseas or unfamiliar institutions.",
         "Insistence on absolute secrecy ('Keep this between us until the deal closes').",
@@ -287,9 +355,11 @@
       "responses_en": [
         "BEC is responsible for billions in annual losses. Always establish dual-signature policies and verify changes to payment details via a confirmed verbal phone call."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "बिजनेस ईमेल कॉम्प्रोमाइज (BEC) में हमलावर कंपनी के ईमेल की नकल या हैक करके कर्मचारियों से नकली खाते में पैसे ट्रांसफर या गिफ्ट कार्ड खरीदने को कहते हैं।"
+      ],
       "pro_tip_en": "A 30-second phone call to verify an invoice can prevent millions of dollars in corporate wire fraud.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "भुगतान से पहले 30 सेकंड की स्वतंत्र फोन पुष्टि करोड़ों रुपये की कॉर्पोरेट धोखाधड़ी रोक सकती है।",
       "default_risk": 0.25
     },
     {
@@ -303,18 +373,35 @@
         "Should I pay the ransom?",
         "How to prevent ransomware?",
         "Ransomware protection",
-        "What to do if infected with ransomware"
+        "What to do if infected with ransomware",
+        "what is ransomware",
+        "what is ransomeware",
+        "what is ransome",
+        "define ransomware",
+        "explain ransomware",
+        "how ransomware attacks work",
+        "how does ransomware encrypt files",
+        "what is a ransom note"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "रैनसमवेयर क्या है",
+        "रैनसमवेयर से कैसे बचें",
+        "फाइलें एन्क्रिप्ट हो गई हैं"
+      ],
       "summary_en": "Ransomware is malicious software that encrypts your files and holds them hostage while demanding payment (usually in cryptocurrency) in exchange for a decryption key.",
-      "summary_hi": "",
+      "summary_hi": "रैनसमवेयर एक खतरनाक मैलवेयर है जो आपकी फ़ाइलों को एन्क्रिप्ट कर लॉक कर देता है और उन्हें खोलने के लिए फिरौती (अक्सर क्रिप्टोकरेंसी) मांगता है।",
       "action_steps_en": [
         "IMMEDIATELY disconnect infected devices from Wi-Fi, Ethernet, and Bluetooth to prevent network lateral movement.",
         "Do NOT pay the ransom—security agencies (FBI/CISA) advise against payment because it funds criminal syndicates and provides zero guarantee of file recovery.",
         "Report the incident immediately to your IT security department, incident response team, or local cybersecurity authorities.",
         "Maintain immutable, offline backups following the 3-2-1 backup rule (3 copies, 2 different media, 1 kept offline/offsite)."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "संक्रमण का पता चलते ही डिवाइस को तुरंत Wi-Fi, ईथरनेट और ब्लूटूथ से डिस्कनेक्ट करें।",
+        "फिरौती न दें—भुगतान करने से फ़ाइलें वापस मिलने की कोई गारंटी नहीं होती।",
+        "घटना की तुरंत IT सुरक्षा टीम या राष्ट्रीय साइबर अपराध पोर्टल पर रिपोर्ट करें।",
+        "3-2-1 बैकअप नियम अपनाएं: 3 प्रतियां, 2 अलग माध्यम, और 1 ऑफ़लाइन/एयर-गैप्ड बैकअप।"
+      ],
       "red_flags": [
         "Files suddenly changing extensions to unknown strings (e.g., .locked, .crypt, .lockbit).",
         "Desktop background replaced with ransom instructions and countdown timers.",
@@ -323,9 +410,11 @@
       "responses_en": [
         "Ransomware encrypts your digital assets. Disconnect the computer from all networks immediately, do not pay the ransom, notify IT security, and restore clean files from offline backups."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "रैनसमवेयर एक खतरनाक मैलवेयर है जो आपकी फ़ाइलों को एन्क्रिप्ट कर लॉक कर देता है और उन्हें खोलने के लिए फिरौती (अक्सर क्रिप्टोकरेंसी) मांगता है।"
+      ],
       "pro_tip_en": "Your strongest defense against ransomware is having an offline, air-gapped backup that cannot be reached or encrypted over the network.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "रैनसमवेयर से सबसे मजबूत सुरक्षा एक नियमित ऑफ़लाइन बैकअप है जिसे नेटवर्क के ज़रिए एन्क्रिप्ट नहीं किया जा सकता।",
       "default_risk": 0.9
     },
     {
@@ -354,17 +443,24 @@
         "what does malware do"
       ],
       "patterns_hi": [
-        "मैलवेयर क्या है"
+        "मैलवेयर क्या है",
+        "कंप्यूटर वायरस क्या होता है",
+        "ट्रोजन और स्पाइवेयर"
       ],
       "summary_en": "Malware (malicious software) is an umbrella term covering viruses, worms, trojans, ransomware, spyware, and keyloggers designed to damage, disrupt, or gain unauthorized access to computer systems.",
-      "summary_hi": "",
+      "summary_hi": "मैलवेयर (Malicious Software) में वायरस, ट्रोजन, वर्म, स्पाइवेयर, एडवेयर और कीलॉगर शामिल हैं जो सिस्टम को नुकसान पहुँचाते हैं या डेटा चुराते हैं।",
       "action_steps_en": [
         "Keep Microsoft Defender or an enterprise EDR solution active and updated.",
         "Never download cracked software, keygens, torrents, or pirated games—they are the primary delivery vector for info-stealer malware.",
         "Run a full anti-malware scan if your computer exhibits unexpected slowdowns, high CPU usage, or browser redirects.",
         "Keep your operating system and browsers updated to patch known vulnerabilities (CVEs)."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "सिस्टम में विश्वसनीय एंटीवायरस/EDR सक्रिय और अपडेटेड रखें।",
+        "क्रैक्ड सॉफ्टवेयर, कीजेन या पायरेटेड ऐप्स कभी डाउनलोड न करें।",
+        "अचानक सिस्टम धीमा होने या अनजान पॉप-अप दिखने पर पूरा स्कैन चलाएं।",
+        "ऑपरेटिंग सिस्टम और ब्राउज़र को हमेशा नवीनतम सुरक्षा अपडेट पर रखें।"
+      ],
       "red_flags": [
         "Browser homepage or default search engine changing without your consent.",
         "Frequent pop-ups, even when the web browser is closed.",
@@ -373,9 +469,11 @@
       "responses_en": [
         "Malware encompasses all harmful software like trojans, spyware, and worms. Avoid untrusted downloads, keep automatic updates enabled, and maintain active endpoint protection."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "मैलवेयर (Malicious Software) में वायरस, ट्रोजन, वर्म, स्पाइवेयर, एडवेयर और कीलॉगर शामिल हैं जो सिस्टम को नुकसान पहुँचाते हैं या डेटा चुराते हैं।"
+      ],
       "pro_tip_en": "Infostealers search your browser cache for saved passwords and session cookies. Never store sensitive master passwords in your plain browser storage.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "इंफोस्टीलर मैलवेयर ब्राउज़र में सेव पासवर्ड और कुकीज़ चुराते हैं—संवेदनशील पासवर्ड केवल समर्पित पासवर्ड मैनेजर में रखें।",
       "default_risk": 0.7
     },
     {
@@ -389,18 +487,34 @@
         "Password length vs complexity",
         "Why is password reuse bad?",
         "How do hackers crack passwords?",
-        "Safe passwords guide"
+        "Safe passwords guide",
+        "what is a strong password",
+        "how to create a strong password",
+        "password security tips",
+        "what is a passphrase",
+        "password manager definition",
+        "why unique passwords matter"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "पासवर्ड सुरक्षा क्या है",
+        "मजबूत पासवर्ड कैसे बनाएं",
+        "पासवर्ड सुरक्षा नियम",
+        "पासफ़्रेज़ क्या है"
+      ],
       "summary_en": "Strong authentication starts with high entropy: Passwords should be long, unique for every account, and unpredictable. Modern standards (NIST SP 800-63B) favor length and passphrases over complex, hard-to-remember character combinations.",
-      "summary_hi": "",
+      "summary_hi": "मजबूत सुरक्षा के लिए हर खाते का पासवर्ड लंबा (14–16+ अक्षर), अनोखा और अनुमान लगाने में कठिन होना चाहिए।",
       "action_steps_en": [
         "Use a Passphrase: Combine 4 to 5 random, unrelated words (e.g., 'correct-horse-battery-staple' or 'purple-cactus-orbit-piano!').",
         "Aim for at least 14 to 16 characters in length—length provides exponential resistance against brute-force cracking.",
         "NEVER reuse the same password across multiple accounts. If one service suffers a breach, attackers use automated 'credential stuffing' to breach all your accounts.",
         "Use a dedicated Password Manager to generate and store random 20+ character passwords."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "4–5 असंबंधित शब्दों से मिलकर एक लंबा पासफ़्रेज़ (Passphrase) बनाएं।",
+        "कम से कम 14 से 16 अक्षरों की लंबाई रखें ताकि ब्रूट-फोर्स हमले विफल हों।",
+        "एक ही पासवर्ड को कभी दो वेबसाइटों पर दोबारा इस्तेमाल न करें।",
+        "सभी खातों के लिए अलग और जटिल पासवर्ड बनाने हेतु पासवर्ड मैनेजर का उपयोग करें।"
+      ],
       "red_flags": [
         "Using personal info: birthdays, pet names, kids' names, spouse names, sports teams.",
         "Predictable substitutions like 'P@ssw0rd2024!'. Automated cracking dictionaries guess these in milliseconds.",
@@ -409,9 +523,11 @@
       "responses_en": [
         "Focus on length and uniqueness. Use 4-5 random words to create memorable passphrases, never reuse passwords, and let a password manager handle the rest."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "मजबूत सुरक्षा के लिए हर खाते का पासवर्ड लंबा (14–16+ अक्षर), अनोखा और अनुमान लगाने में कठिन होना चाहिए।"
+      ],
       "pro_tip_en": "A 16-character passphrase made of 4 common words is vastly more secure and easier to remember than an 8-character string of random symbols.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "4 सामान्य शब्दों का 16-अक्षरीय पासफ़्रेज़ छोटे जटिल पासवर्ड से कहीं अधिक सुरक्षित और याद रखने में आसान होता है।",
       "default_risk": 0.3
     },
     {
@@ -426,16 +542,24 @@
         "What if the password manager gets hacked?",
         "Password manager benefits"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "पासवर्ड मैनेजर क्या है",
+        "पासवर्ड मैनेजर क्यों इस्तेमाल करें"
+      ],
       "summary_en": "A password manager is an encrypted digital vault that generates, stores, and autofills strong, unique credentials for all your web services and applications.",
-      "summary_hi": "",
+      "summary_hi": "पासवर्ड मैनेजर एक एन्क्रिप्टेड डिजिटल वॉल्ट है जो हर वेबसाइट के लिए मजबूत और अलग पासवर्ड बनाता, सुरक्षित रखता और ऑटोफ़िल करता है।",
       "action_steps_en": [
         "Adopt a reputable password manager (e.g., Bitwarden, 1Password, KeePassXC).",
         "Create one extremely strong, memorable Master Passphrase (20+ characters) that you never write down or share.",
         "Enable Multi-Factor Authentication (preferably with a hardware security key or authenticator app) on your password manager vault.",
         "Leverage password managers to protect against phishing: They will not autofill your credentials if you land on a spoofed phishing URL."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "विश्वसनीय पासवर्ड मैनेजर (जैसे Bitwarden, 1Password, KeePassXC) चुनें।",
+        "वॉल्ट के लिए एक मजबूत मास्टर पासफ़्रेज़ बनाएं जिसे कहीं साझा न करें।",
+        "अपने पासवर्ड मैनेजर खाते पर MFA/पासकी अनिवार्य रूप से चालू करें।",
+        "ऑटोफ़िल सुविधा नकली फ़िशिंग डोमेन पर पासवर्ड भरने से बचाती है।"
+      ],
       "red_flags": [
         "Using the browser's built-in password store without a master password lock.",
         "Storing passwords in unencrypted Word, Excel, or Notepad files."
@@ -443,9 +567,11 @@
       "responses_en": [
         "Password managers are essential modern security tools. They use zero-knowledge end-to-end encryption so only you hold the decryption key. They prevent password reuse and neutralize phishing."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "पासवर्ड मैनेजर एक एन्क्रिप्टेड डिजिटल वॉल्ट है जो हर वेबसाइट के लिए मजबूत और अलग पासवर्ड बनाता, सुरक्षित रखता और ऑटोफ़िल करता है।"
+      ],
       "pro_tip_en": "Password managers automatically protect you against typosquatting phishing sites: if the domain is fake, the password manager simply won't offer to autofill.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "यदि वेबसाइट का डोमेन नकली है, तो पासवर्ड मैनेजर पासवर्ड ऑटोफ़िल नहीं करेगा—यह फ़िशिंग से ऑटोमैटिक सुरक्षा देता है।",
       "default_risk": 0.3
     },
     {
@@ -459,18 +585,35 @@
         "Authenticator apps vs SMS",
         "Best MFA method",
         "How does 2FA work?",
-        "Explain two factor authentication"
+        "Explain two factor authentication",
+        "what is 2fa",
+        "what is mfa",
+        "what is two factor authentication",
+        "what are passkeys",
+        "why use 2fa",
+        "how does mfa protect accounts",
+        "2fa vs mfa"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "एमएफए क्या है",
+        "MFA क्या है",
+        "2FA क्या होता है",
+        "टू फैक्टर ऑथेंटिकेशन"
+      ],
       "summary_en": "Multi-Factor Authentication (MFA) requires two or more distinct verification factors before granting access: Something you know (password), Something you have (authenticator app, security key), and Something you are (biometrics).",
-      "summary_hi": "",
+      "summary_hi": "मल्टी-फैक्टर ऑथेंटिकेशन (MFA/2FA) में लॉगिन के लिए पासवर्ड के अलावा एक अतिरिक्त सत्यापन चरण (ऐप कोड, बायोमेट्रिक या सुरक्षा कुंजी) आवश्यक होता है।",
       "action_steps_en": [
         "Enable MFA on every critical account, starting with your email, banking, and password manager.",
         "Rank MFA methods from strongest to weakest: 1) Hardware Keys (YubiKey/FIDO2), 2) Passkeys, 3) Authenticator Apps (Google Authenticator, Aegis), 4) SMS/Email codes.",
         "Never share your 6-digit MFA code with ANYONE over the phone, email, or chat—no legitimate technician will ask for it.",
         "Save your one-time emergency backup recovery codes in a secure, encrypted offline location."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "ईमेल, बैंकिंग, सोशल मीडिया और पासवर्ड मैनेजर पर तुरंत MFA चालू करें।",
+        "SMS OTP के बजाय Authenticator ऐप (जैसे Google Authenticator/Aegis) या पासकी चुनें।",
+        "अपना 6-अंकीय MFA कोड कभी किसी कॉलर या चैट पर साझा न करें।",
+        "आपातकालीन रिकवरी कोड किसी सुरक्षित ऑफ़लाइन स्थान या पासवर्ड मैनेजर में रखें।"
+      ],
       "red_flags": [
         "Receiving unsolicited MFA prompts when you are not trying to log in (indicates your password has already been compromised).",
         "Anyone claiming to be support asking you to 'read back the code you just received'."
@@ -478,9 +621,11 @@
       "responses_en": [
         "MFA adds a critical second layer of defense. Even if attackers steal your password, they cannot access your account without your physical second factor. Prefer authenticator apps or security keys over SMS."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "मल्टी-फैक्टर ऑथेंटिकेशन (MFA/2FA) में लॉगिन के लिए पासवर्ड के अलावा एक अतिरिक्त सत्यापन चरण (ऐप कोड, बायोमेट्रिक या सुरक्षा कुंजी) आवश्यक होता है।"
+      ],
       "pro_tip_en": "Enabling MFA blocks over 99% of automated credential-stuffing and account takeover attacks.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "MFA चालू करने से 99% से अधिक स्वचालित पासवर्ड-चोरी हमले विफल हो जाते हैं।",
       "default_risk": 0.25
     },
     {
@@ -494,16 +639,24 @@
         "What to do if getting repeated MFA requests?",
         "MFA fatigue attack"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "MFA फ़टीग अटैक क्या है",
+        "बार-बार लॉगिन नोटिफिकेशन आ रहा है"
+      ],
       "summary_en": "MFA Fatigue (also called MFA Bombing) is a social engineering technique where attackers who already have your password send dozens of push notifications to your phone in hopes you will accidentally tap 'Approve' to make the buzzing stop.",
-      "summary_hi": "",
+      "summary_hi": "MFA फ़टीग हमले में, आपका पासवर्ड चुराने के बाद हमलावर बार-बार लॉगिन अप्रूवल नोटिफिकेशन भेजते हैं ताकि आप परेशान होकर गलती से 'Approve' दबा दें।",
       "action_steps_en": [
         "NEVER tap 'Approve' on an unexpected MFA notification.",
         "If you receive repeated unsolicited MFA requests, decline the prompt immediately and report it to IT security.",
         "Change your account password immediately from a trusted device—the spammed notifications prove your password is known to attackers.",
         "Switch to number-matching MFA (where you must type the numbers shown on the screen into your authenticator app)."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "बिना स्वयं लॉगिन किए आए किसी भी MFA अनुरोध को कभी 'Approve' न करें।",
+        "अवांछित अनुरोध को तुरंत 'Deny' करें और सुरक्षा टीम को सूचित करें।",
+        "तुरंत अपना पासवर्ड बदलें, क्योंकि बार-बार नोटिफिकेशन का अर्थ है पासवर्ड लीक हो चुका है।",
+        "नंबर-मैचिंग (Number-matching) MFA या पासकी पर स्विच करें।"
+      ],
       "red_flags": [
         "Multiple push notifications arriving late at night or during meetings.",
         "A caller pretending to be IT claiming: 'We are sending a test prompt, please tap Approve to clear the error'."
@@ -511,9 +664,11 @@
       "responses_en": [
         "MFA fatigue exploits human frustration. Never approve an unprompted sign-in request. Decline the prompt and immediately change your password, because the attacker already knows it."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "MFA फ़टीग हमले में, आपका पासवर्ड चुराने के बाद हमलावर बार-बार लॉगिन अप्रूवल नोटिफिकेशन भेजते हैं ताकि आप परेशान होकर गलती से 'Approve' दबा दें।"
+      ],
       "pro_tip_en": "If you tap 'Decline' on an MFA prompt, modern systems automatically trigger an alert to your company's security operations center (SOC).",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "अनपेक्षित MFA पॉप-अप आना खतरे की घंटी है—इसे अस्वीकार करें और तुरंत पासवर्ड बदलें।",
       "default_risk": 0.25
     },
     {
@@ -528,23 +683,33 @@
         "Explain passkeys",
         "Can passkeys be phished?"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "पासकी क्या है",
+        "पासकी कैसे काम करती है",
+        "पासवर्डलेस लॉगिन"
+      ],
       "summary_en": "Passkeys are a modern, passwordless authentication standard based on FIDO2/WebAuthn public-key cryptography. They replace passwords with cryptographic key pairs stored on your device and unlocked via biometrics (Face ID/fingerprint) or device PIN.",
-      "summary_hi": "",
+      "summary_hi": "पासकी (Passkey) FIDO2/WebAuthn पर आधारित पासवर्ड-रहित लॉगिन तकनीक है जो फिंगरप्रिंट/फेस अनलॉक और डिवाइस की क्रिप्टोग्राफ़िक कुंजी का उपयोग करती है।",
       "action_steps_en": [
         "Adopt passkeys for supported services like Google, Apple, Microsoft, Amazon, and GitHub.",
         "Enjoy phishing immunity: Passkeys are cryptographically bound to the exact website domain name—they physically cannot be entered on or phished by a fake website.",
         "Sync passkeys securely through your trusted ecosystem (Apple iCloud Keychain, Google Password Manager, or Bitwarden/1Password).",
         "Keep at least two devices enrolled (e.g., your laptop and your phone) so you don't lose account access if one device is damaged."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "Google, Microsoft, Apple, Amazon और GitHub जैसे समर्थित खातों पर पासकी चालू करें।",
+        "पासकी केवल असली डोमेन से जुड़ी होती हैं, इसलिए नकली फ़िशिंग साइट पर काम नहीं करतीं।",
+        "बैकअप के लिए कम से कम दो विश्वसनीय डिवाइस में पासकी सिंक या रजिस्टर रखें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Passkeys replace passwords with un-phishable cryptographic keys bound to specific domains. You unlock them with your fingerprint or face scan, making credential theft practically impossible."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "पासकी (Passkey) FIDO2/WebAuthn पर आधारित पासवर्ड-रहित लॉगिन तकनीक है जो फिंगरप्रिंट/फेस अनलॉक और डिवाइस की क्रिप्टोग्राफ़िक कुंजी का उपयोग करती है।"
+      ],
       "pro_tip_en": "Passkeys eliminate the possibility of phishing and credential reuse entirely. They represent the gold standard of modern identity security.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "पासकी फ़िशिंग और पासवर्ड-चोरी दोनों से लगभग पूर्ण सुरक्षा प्रदान करती हैं।",
       "default_risk": 0.25
     },
     {
@@ -558,18 +723,33 @@
         "Man in the middle attack Wi-Fi",
         "How to stay safe on public Wi-Fi?",
         "Should I use Wi-Fi at coffee shops?",
-        "Public Wi-Fi security tips"
+        "Public Wi-Fi security tips",
+        "what are public wifi risks",
+        "is public wifi safe",
+        "what is an evil twin attack",
+        "public wifi dangers",
+        "using vpn on public wifi"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "सार्वजनिक वाईफाई के खतरे",
+        "पब्लिक वाईफाई के खतरे",
+        "क्या फ्री वाईफाई सुरक्षित है",
+        "ईविल ट्विन अटैक"
+      ],
       "summary_en": "Public Wi-Fi networks in airports, hotels, and cafes are unencrypted open networks. Attackers can snoop on unencrypted traffic, conduct Man-In-The-Middle (MITM) attacks, or set up rogue 'Evil Twin' access points with identical names.",
-      "summary_hi": "",
+      "summary_hi": "एयरपोर्ट, कैफे या होटल के पब्लिक Wi-Fi नेटवर्क अक्सर असुरक्षित होते हैं जहाँ हमलावर डेटा इंटरसेप्ट (MITM) या नकली 'Evil Twin' हॉटस्पॉट बना सकते हैं।",
       "action_steps_en": [
         "Turn off 'Auto-Connect to Open Wi-Fi' on your phone and laptop.",
         "Use a trusted Virtual Private Network (VPN) or use your phone's cellular hotspot when performing banking or sensitive work.",
         "Ensure every visited website displays 'HTTPS' and has no SSL certificate warnings.",
         "Turn off File Sharing and AirDrop/Nearby Share when connected to public hotspots."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "फोन और लैपटॉप में 'Auto-Connect to Open Wi-Fi' बंद रखें।",
+        "पब्लिक Wi-Fi पर बैंकिंग, UPI या संवेदनशील लॉगिन करने से बचें; मोबाइल हॉटस्पॉट का उपयोग करें।",
+        "यदि आवश्यक हो तो विश्वसनीय VPN और HTTPS वेबसाइटों का ही उपयोग करें।",
+        "पब्लिक नेटवर्क पर फ़ाइल शेयरिंग और AirDrop/Nearby Share बंद रखें।"
+      ],
       "red_flags": [
         "Two identical network names (e.g., 'Starbucks_Guest' and 'Starbucks_Guest_Free').",
         "Networks asking you to install a security certificate or download an app to gain internet access.",
@@ -578,9 +758,11 @@
       "responses_en": [
         "Public Wi-Fi can expose your device to traffic eavesdropping and rogue access points. Use a reputable VPN or cellular hotspot, ensure HTTPS connections, and disable file sharing."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "एयरपोर्ट, कैफे या होटल के पब्लिक Wi-Fi नेटवर्क अक्सर असुरक्षित होते हैं जहाँ हमलावर डेटा इंटरसेप्ट (MITM) या नकली 'Evil Twin' हॉटस्पॉट बना सकते हैं।"
+      ],
       "pro_tip_en": "Your mobile phone's personal hotspot is exponentially safer than any free airport or coffee shop public Wi-Fi network.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "आपका मोबाइल हॉटस्पॉट किसी भी फ्री पब्लिक Wi-Fi से कहीं अधिक सुरक्षित है।",
       "default_risk": 0.25
     },
     {
@@ -595,23 +777,33 @@
         "VPN myths and facts",
         "How does VPN work?"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "VPN क्या है",
+        "VPN कब इस्तेमाल करें",
+        "क्या VPN फ़िशिंग रोकता है"
+      ],
       "summary_en": "A Virtual Private Network (VPN) creates an encrypted tunnel between your device and a secure server, protecting your network traffic from local eavesdroppers and disguising your IP address.",
-      "summary_hi": "",
+      "summary_hi": "VPN (Virtual Private Network) आपके डिवाइस और सर्वर के बीच एक एन्क्रिप्टेड सुरंग बनाता है जो पब्लिक नेटवर्क पर आपके ट्रैफ़िक को सुरक्षित रखता है।",
       "action_steps_en": [
         "Use a VPN when working on public Wi-Fi, in hotels, or connecting to company internal systems remotely.",
         "Understand what a VPN DOES NOT DO: It does not stop phishing, it does not prevent malware downloads, and it does not make you immune to credential theft.",
         "Choose reputable, paid, no-logs VPN providers over suspicious 'free' VPNs that sell your browsing data.",
         "Always use your organization's official corporate VPN when accessing internal corporate applications."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "पब्लिक Wi-Fi या दूरस्थ कार्य (Remote Work) के समय विश्वसनीय VPN का उपयोग करें।",
+        "संदिग्ध 'मुफ्त' VPN ऐप्स से बचें जो आपका ब्राउज़िंग डेटा बेच सकते हैं।",
+        "याद रखें: VPN फ़िशिंग लिंक, मैलवेयर डाउनलोड या कमजोर पासवर्ड से नहीं बचाता।"
+      ],
       "red_flags": [],
       "responses_en": [
         "A VPN encrypts your network traffic, shielding you on untrusted public Wi-Fi networks. However, it does not stop you from falling for phishing links or downloading malware."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "VPN (Virtual Private Network) आपके डिवाइस और सर्वर के बीच एक एन्क्रिप्टेड सुरंग बनाता है जो पब्लिक नेटवर्क पर आपके ट्रैफ़िक को सुरक्षित रखता है।"
+      ],
       "pro_tip_en": "A VPN protects your connection in transit, but if you type your password into a phishing site, a VPN will not protect you.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "VPN आपके इंटरनेट ट्रैफ़िक को एन्क्रिप्ट करता है, लेकिन यदि आप नकली साइट पर पासवर्ड डालेंगे तो VPN सुरक्षा नहीं कर पाएगा।",
       "default_risk": 0.25
     },
     {
@@ -627,16 +819,25 @@
         "Safe browsing tips",
         "Dangerous websites"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "सुरक्षित ब्राउज़िंग कैसे करें",
+        "HTTPS क्या होता है",
+        "नकली वेबसाइट कैसे पहचानें"
+      ],
       "summary_en": "Safe browsing involves inspecting domain names, understanding SSL/TLS encryption, and avoiding drive-by download traps. Crucially, HTTPS means your connection is encrypted, NOT that the website owner is honest.",
-      "summary_hi": "",
+      "summary_hi": "सुरक्षित ब्राउज़िंग में डोमेन नाम जांचना, HTTPS का सही अर्थ समझना और खतरनाक डाउनलोड से बचना शामिल है। HTTPS का मतलब सुरक्षित कनेक्शन है, ईमानदार मालिक नहीं।",
       "action_steps_en": [
         "Inspect the domain name carefully: Check for typosquatting (e.g., paypa1.com, netfIix.com with an uppercase 'i').",
         "Remember: Attackers use HTTPS too! Over 80% of modern phishing websites have valid SSL certificates and padlock icons.",
         "Never bypass browser security interstitial warnings ('Deceptive site ahead').",
         "Keep browser extensions to a minimum and audit permissions regularly."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "URL में वर्तनी की त्रुटियां जांचें (जैसे paypa1.com या netfIix.com)।",
+        "याद रखें कि 80% से अधिक आधुनिक फ़िशिंग साइटों पर भी HTTPS पैडलॉक आइकन होता है।",
+        "ब्राउज़र की 'Deceptive site ahead' चेतावनी को कभी अनदेखा न करें।",
+        "अनावश्यक ब्राउज़र एक्सटेंशन हटा दें और उनकी अनुमतियां जांचते रहें।"
+      ],
       "red_flags": [
         "Websites with countdown timers demanding you claim a prize or install an update immediately.",
         "Download prompts that initiate automatically without you clicking anything.",
@@ -645,9 +846,11 @@
       "responses_en": [
         "Browsing safely means verifying domain names and not trusting a site solely because it has HTTPS. Avoid suspicious downloads, keep extensions minimal, and never ignore browser warnings."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "सुरक्षित ब्राउज़िंग में डोमेन नाम जांचना, HTTPS का सही अर्थ समझना और खतरनाक डाउनलोड से बचना शामिल है। HTTPS का मतलब सुरक्षित कनेक्शन है, ईमानदार मालिक नहीं।"
+      ],
       "pro_tip_en": "HTTPS protects data from eavesdroppers between you and the server. It does NOT guarantee that the server doesn't belong to a criminal.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "पैडलॉक आइकन केवल कनेक्शन एन्क्रिप्शन दिखाता है—यह गारंटी नहीं देता कि वेबसाइट असली है।",
       "default_risk": 0.25
     },
     {
@@ -662,16 +865,23 @@
         "Operating system updates security",
         "Patch Tuesday"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "सॉफ्टवेयर अपडेट क्यों जरूरी हैं",
+        "सिक्योरिटी पैच क्या है"
+      ],
       "summary_en": "Software updates and security patches fix known vulnerabilities and programming flaws (CVEs) that cybercriminals actively scan the internet to exploit.",
-      "summary_hi": "",
+      "summary_hi": "सॉफ्टवेयर अपडेट और सुरक्षा पैच उन ज्ञात कमजोरियों (CVEs) को ठीक करते हैं जिनका फायदा उठाकर हैकर सिस्टम में प्रवेश करते हैं।",
       "action_steps_en": [
         "Enable automatic updates for your operating system (Windows/macOS), browsers (Chrome/Firefox/Edge), and mobile devices.",
         "Restart your computer when updates require it—many critical patches don't take effect until the system reboot completes.",
         "Uninstall obsolete software and old browser extensions that you no longer use.",
         "Apply critical security patches within 24 to 48 hours of release."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "Windows/macOS, मोबाइल OS और ब्राउज़र में ऑटोमैटिक अपडेट चालू रखें।",
+        "अपडेट के बाद डिवाइस रीस्टार्ट करना न भूलें ताकि पैच पूरी तरह लागू हों।",
+        "पुराने और उपयोग में न आने वाले सॉफ्टवेयर व एक्सटेंशन हटा दें।"
+      ],
       "red_flags": [
         "Ignoring 'Update Available' notifications for weeks at a time.",
         "Downloading 'Flash Player' or 'Video Player' updates from pop-up banners—these are almost always malware."
@@ -679,9 +889,11 @@
       "responses_en": [
         "Software updates are your primary armor against known cyber exploits. Enable automatic updates, reboot promptly, and only download updates through official system settings."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "सॉफ्टवेयर अपडेट और सुरक्षा पैच उन ज्ञात कमजोरियों (CVEs) को ठीक करते हैं जिनका फायदा उठाकर हैकर सिस्टम में प्रवेश करते हैं।"
+      ],
       "pro_tip_en": "Over 90% of successful corporate breaches exploit software vulnerabilities for which a security patch was already available for months.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "अधिकांश बड़े साइबर हमले उन पुरानी कमजोरियों पर होते हैं जिनके लिए पैच महीनों पहले उपलब्ध हो चुके थे।",
       "default_risk": 0.25
     },
     {
@@ -696,23 +908,33 @@
         "Full disk encryption benefits",
         "Is encrypted data safe?"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "डेटा एन्क्रिप्शन क्या है",
+        "बिटलॉकर और फाइलवॉल्ट",
+        "फुल डिस्क एन्क्रिप्शन"
+      ],
       "summary_en": "Encryption scrambles plaintext data into unreadable ciphertext using mathematical algorithms and cryptographic keys, ensuring that only authorized parties holding the key can decrypt it.",
-      "summary_hi": "",
+      "summary_hi": "एन्क्रिप्शन सामान्य डेटा को अपठनीय कोड में बदल देता है जिसे केवल सही क्रिप्टोग्राफ़िक कुंजी से ही पढ़ा जा सकता है।",
       "action_steps_en": [
         "Enable full-disk encryption on all laptops and mobile devices (BitLocker on Windows, FileVault on macOS).",
         "If a full-disk encrypted laptop is lost or stolen, thieves cannot read your files even if they pull out the physical hard drive.",
         "Ensure sensitive files sent via email or cloud share are encrypted or password-protected with out-of-band key sharing.",
         "Safeguard your BitLocker or FileVault recovery key in a secure, non-public vault."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "लैपटॉप और मोबाइल पर फुल-डिस्क एन्क्रिप्शन (BitLocker / FileVault) चालू रखें।",
+        "संवेदनशील दस्तावेज़ भेजते समय पासवर्ड-सुरक्षा या एन्क्रिप्टेड चैनल उपयोग करें।",
+        "अपनी रिकवरी कुंजी सुरक्षित ऑफ़लाइन वॉल्ट में संभाल कर रखें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Encryption protects data both at rest (stored on devices) and in transit (traveling over networks). Always turn on BitLocker or FileVault so stolen hardware cannot lead to stolen data."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "एन्क्रिप्शन सामान्य डेटा को अपठनीय कोड में बदल देता है जिसे केवल सही क्रिप्टोग्राफ़िक कुंजी से ही पढ़ा जा सकता है।"
+      ],
       "pro_tip_en": "Full disk encryption turns a stolen laptop from a devastating corporate data breach into a minor hardware replacement incident.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "फुल-डिस्क एन्क्रिप्शन चोरी हुए लैपटॉप को बड़े डेटा लीक में बदलने से रोकता है।",
       "default_risk": 0.25
     },
     {
@@ -727,16 +949,24 @@
         "Is it safe to open zip files from email?",
         "Malicious attachments warning"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "संदिग्ध ईमेल अटैचमेंट",
+        "खतरनाक फाइल एक्सटेंशन",
+        "मैलवेयर डाउनलोड"
+      ],
       "summary_en": "Email attachments and web downloads are top infection vectors for trojans, info-stealers, and ransomware. Attackers disguise executables as invoices, resumes, or shipping manifests.",
-      "summary_hi": "",
+      "summary_hi": "ईमेल अटैचमेंट और संदिग्ध डाउनलोड ट्रोजन व रैनसमवेयर फैलने के प्रमुख माध्यम हैं; हमलावर .exe/.vbs फ़ाइलों को बिल या रिज़्यूमे जैसा दिखाते हैं।",
       "action_steps_en": [
         "Examine file extensions carefully: watch out for double extensions (e.g., 'Invoice_Q3.pdf.exe' or 'Receipt.docx.vbs').",
         "High-risk file extensions include: .exe, .scr, .iso, .vbs, .js, .bat, and .hta.",
         "NEVER click 'Enable Content' or 'Enable Macros' on unexpected Microsoft Office documents.",
         "If someone sends an unexpected archive (.zip or .7z) with a password in the email body, it is designed to bypass security email scanners."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "डबल फ़ाइल एक्सटेंशन से सावधान रहें (जैसे Invoice.pdf.exe या Receipt.docx.vbs)।",
+        ".exe, .scr, .iso, .vbs, .bat, .apk जैसी फ़ाइलें अनजान स्रोत से न चलाएं।",
+        "अनपेक्षित Office दस्तावेज़ों में कभी 'Enable Macros / Enable Content' पर क्लिक न करें।"
+      ],
       "red_flags": [
         "An invoice sent as an executable file (.exe or .scr) or disk image (.iso).",
         "Documents prompting you to disable security controls to view protected content.",
@@ -745,9 +975,11 @@
       "responses_en": [
         "Treat all unsolicited attachments with extreme skepticism. Watch for double extensions, never enable macros, and never open .exe or .iso files sent via email."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "ईमेल अटैचमेंट और संदिग्ध डाउनलोड ट्रोजन व रैनसमवेयर फैलने के प्रमुख माध्यम हैं; हमलावर .exe/.vbs फ़ाइलों को बिल या रिज़्यूमे जैसा दिखाते हैं।"
+      ],
       "pro_tip_en": "Real invoices are almost never delivered as .zip, .iso, or .exe files. If you see those extensions, report the message immediately.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "असली इनवॉइस या KYC दस्तावेज़ कभी .zip, .iso या .exe फ़ाइल के रूप में नहीं आते।",
       "default_risk": 0.25
     },
     {
@@ -788,17 +1020,23 @@
         "कॉलर कहता है कि तुरंत पैसे न भेजने पर आपको गिरफ्तार कर लिया जाएगा। क्या करें?",
         "कॉलर कंप्यूटर सुरक्षित करने के लिए रिमोट-एक्सेस सॉफ्टवेयर इंस्टॉल करने को कहता है। सुरक्षित तरीका क्या है?",
         "कोई अनुरोध गोपनीय बताकर सामान्य स्वीकृति चरण छोड़ने को कहता है। क्या करें?",
-        "सोशल इंजीनियरिंग क्या है"
+        "सोशल इंजीनियरिंग क्या है",
+        "सोशल इंजीनियरिंग हमले",
+        "इंसानी हैकिंग"
       ],
       "summary_en": "Social engineering is the psychological manipulation of people into performing actions or divulging confidential information, bypassing technical security controls.",
-      "summary_hi": "",
+      "summary_hi": "सोशल इंजीनियरिंग तकनीक के बजाय इंसान की भावनाओं (डर, जल्दबाजी, लालच, भरोसा) का इस्तेमाल कर गोपनीय जानकारी निकलवाने की कला है।",
       "action_steps_en": [
         "Recognize the 5 emotional triggers attackers use: 1) Urgency, 2) Fear/Intimidation, 3) Authority, 4) Curiosity/Greed, and 5) Sympathy/Helpfulness.",
         "Slow down: Legitimate emergencies will never be jeopardized by a 2-minute independent verification.",
         "Be willing to challenge authority politely when standard security policies are at stake.",
         "Never plug in random USB drives found in parking lots, hallways, or lobbies (Baiting)."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "5 मुख्य जाल पहचानें: जल्दबाजी, डर, अधिकार (Authority), लालच और सहानुभूति।",
+        "दबाव में निर्णय न लें—2 मिनट रुककर स्वतंत्र माध्यम से पुष्टि करें।",
+        "पार्किंग या सार्वजनिक जगह मिले अनजान USB ड्राइव कभी कंप्यूटर में न लगाएं।"
+      ],
       "red_flags": [
         "Someone rushing you: 'We will lose this client if you don't send the files in 5 minutes!'.",
         "Unfamiliar technicians asking you to disable your antivirus or read them your password.",
@@ -830,7 +1068,7 @@
         "प्रक्रियाएं पहचान की नकल और अनधिकृत कार्रवाई रोकती हैं; दबाव में इन्हें न छोड़ें।"
       ],
       "pro_tip_en": "Attackers hack humans because humans are easier to exploit than 256-bit AES encryption. When an email or call induces sudden anxiety, that emotion is your warning alarm.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "जब कोई कॉल या संदेश अचानक घबराहट पैदा करे, तो वही भावना आपकी सबसे बड़ी चेतावनी है।",
       "default_risk": 0.25
     },
     {
@@ -845,16 +1083,24 @@
         "Office security awareness",
         "Protecting physical documents"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "फिजिकल सिक्योरिटी क्या है",
+        "क्लीन डेस्क पॉलिसी",
+        "टेलगेटिंग"
+      ],
       "summary_en": "Physical security protects hardware, paper records, and workspaces from unauthorized access. A clean desk policy ensures sensitive information is not exposed to passersby, visitors, or cleaners.",
-      "summary_hi": "",
+      "summary_hi": "भौतिक सुरक्षा (Physical Security) और क्लीन डेस्क नीति लैपटॉप, आईडी कार्ड और कागजी दस्तावेज़ों को अनधिकृत पहुंच से बचाती है।",
       "action_steps_en": [
         "Always lock your screen (Windows Key + L or Mac Ctrl + Cmd + Q) every single time you step away from your desk.",
         "Never leave company laptops, access badges, or sensitive client files visible in parked cars or unattended conference rooms.",
         "Do not allow 'Tailgating': ensure every person swipes their own security badge at building access doors.",
         "Shred sensitive physical documents using cross-cut shredders rather than throwing them into standard recycling bins."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "डेस्क छोड़ते समय हमेशा स्क्रीन लॉक करें (Win+L या Ctrl+Cmd+Q)।",
+        "पार्क की गई कार या खुले मीटिंग रूम में लैपटॉप या दस्तावेज़ न छोड़ें।",
+        "दफ्तर के सुरक्षित दरवाज़ों पर अनजान लोगों को बिना बैज के प्रवेश (Tailgating) न दें।"
+      ],
       "red_flags": [
         "Sticky notes containing passwords stuck to monitors or under keyboards.",
         "Unknown individuals wandering corporate corridors without visitor badges.",
@@ -863,9 +1109,11 @@
       "responses_en": [
         "Digital safety requires physical vigilance. Lock your workstation every time you step away (Win+L), safeguard access badges, shred sensitive paperwork, and prevent unauthorized tailgating."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "भौतिक सुरक्षा (Physical Security) और क्लीन डेस्क नीति लैपटॉप, आईडी कार्ड और कागजी दस्तावेज़ों को अनधिकृत पहुंच से बचाती है।"
+      ],
       "pro_tip_en": "Make locking your workstation a physical reflex: fingers on 'Win+L' whenever your feet leave your chair.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "सीट से उठते ही स्क्रीन लॉक करना अपनी आदत बना लें।",
       "default_risk": 0.25
     },
     {
@@ -880,16 +1128,24 @@
         "Can USBs spread viruses?",
         "Plugging in unknown flash drive"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "जूस जैकिंग क्या है",
+        "पब्लिक USB चार्जिंग खतरा",
+        "अनजान पेन ड्राइव"
+      ],
       "summary_en": "USB flash drives can carry malware or hardware exploits (BadUSB) that disguise themselves as keyboards and execute malicious command-line payloads within seconds. Public USB charging ports can also be modified to steal data ('Juice Jacking').",
-      "summary_hi": "",
+      "summary_hi": "अनजान USB ड्राइव BadUSB मैलवेयर फैला सकते हैं, और सार्वजनिक USB चार्जिंग पोर्ट से डेटा चोरी ('Juice Jacking') हो सकती है।",
       "action_steps_en": [
         "NEVER plug an unknown or unverified USB drive into your computer—give it directly to IT security.",
         "Use your own AC wall charger or an external power bank rather than public USB charging kiosks in airports.",
         "If you must charge from public USB ports, use a 'USB Data Blocker' (a hardware adapter that physically disconnects data pins).",
         "Organizations should enforce USB device control policies to restrict unauthorized removable media."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "मिला हुआ या अनजान USB ड्राइव कभी अपने कंप्यूटर में न लगाएं।",
+        "एयरपोर्ट या स्टेशन पर अपने वॉल चार्जर या पावर बैंक का उपयोग करें।",
+        "आवश्यक होने पर केवल चार्जिंग वाला USB Data Blocker इस्तेमाल करें।"
+      ],
       "red_flags": [
         "Promotional USB drives handed out by unknown vendors or left in public lobbies.",
         "Phones prompting 'Trust this computer?' when plugged into a public charging station."
@@ -897,9 +1153,11 @@
       "responses_en": [
         "Never plug in unknown USB flash drives—they can execute malicious code in seconds. For public charging, use standard AC wall outlets or a hardware USB data blocker."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "अनजान USB ड्राइव BadUSB मैलवेयर फैला सकते हैं, और सार्वजनिक USB चार्जिंग पोर्ट से डेटा चोरी ('Juice Jacking') हो सकती है।"
+      ],
       "pro_tip_en": "A BadUSB does not look like a virus to your computer; it registers as an ultra-fast keyboard typing malicious PowerShell commands at 1,000 words per minute.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "हमेशा अपना खुद का पावर एडॉप्टर या पावर बैंक साथ रखें।",
       "default_risk": 0.25
     },
     {
@@ -914,23 +1172,33 @@
         "Safe telecommuting",
         "Home network safety"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "वर्क फ्रॉम होम सुरक्षा",
+        "होम वाईफाई सुरक्षित कैसे करें",
+        "राउटर सुरक्षा"
+      ],
       "summary_en": "Working from home expands the corporate security perimeter to your home network. Vulnerable routers, default credentials, and smart IoT devices can become attack footholds.",
-      "summary_hi": "",
+      "summary_hi": "घर से काम करते समय आपका होम राउटर और स्मार्ट IoT उपकरण भी साइबर सुरक्षा दायरे का हिस्सा बन जाते हैं।",
       "action_steps_en": [
         "Change default router credentials (both the admin password and the Wi-Fi WPA3/WPA2 passphrase).",
         "Create a separate Guest Wi-Fi network for smart home gadgets (IoT cameras, smart bulbs, smart TVs) to isolate them from work devices.",
         "Keep work data strictly on company-issued devices; avoid forwarding work emails to personal email accounts.",
         "Ensure your home router's firmware is updated and remote management features are turned off."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "राउटर का डिफ़ॉल्ट एडमिन पासवर्ड बदलें और WPA2/WPA3 एन्क्रिप्शन रखें।",
+        "स्मार्ट टीवी, कैमरे और IoT गैजेट्स के लिए अलग Guest Wi-Fi नेटवर्क बनाएं।",
+        "ऑफिस का डेटा केवल कंपनी द्वारा अनुमोदित डिवाइस पर ही रखें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Secure your remote workplace: Change default router passwords, isolate smart IoT gadgets on a guest Wi-Fi network, and conduct all business solely on managed corporate devices."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "घर से काम करते समय आपका होम राउटर और स्मार्ट IoT उपकरण भी साइबर सुरक्षा दायरे का हिस्सा बन जाते हैं।"
+      ],
       "pro_tip_en": "Putting your smart home appliances and IoT devices on a dedicated Guest Wi-Fi network prevents a hacked smart lightbulb from compromising your work laptop.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "IoT उपकरणों को अलग Guest Wi-Fi पर रखने से आपका लैपटॉप सुरक्षित रहता है।",
       "default_risk": 0.25
     },
     {
@@ -945,16 +1213,25 @@
         "Android security tips",
         "iPhone security tips"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "मोबाइल सुरक्षा कैसे करें",
+        "स्मार्टफोन सुरक्षित रखें",
+        "APK फाइल खतरा"
+      ],
       "summary_en": "Smartphones hold immense amounts of personal, biometric, and corporate data. Protecting them requires minimal app permissions, verified app stores, and remote wipe capabilities.",
-      "summary_hi": "",
+      "summary_hi": "स्मार्टफोन में बैंकिंग, UPI, ईमेल और बायोमेट्रिक डेटा होता है, इसलिए ऐप अनुमतियों और स्रोतों पर नियंत्रण बेहद ज़रूरी है।",
       "action_steps_en": [
         "Install apps only from official stores (Apple App Store, Google Play); avoid sideloading APK files from third-party websites.",
         "Review app permissions regularly: Revoke access to microphone, camera, contacts, and precise location for apps that do not need them.",
         "Enable 'Find My Device' / 'Find My iPhone' with remote wipe enabled in case of theft.",
         "Set a strong 6-digit PIN or passphrase (avoid 1234 or 0000) combined with biometric face or fingerprint lock."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "ऐप्स केवल Google Play Store या Apple App Store से डाउनलोड करें—थर्ड-पार्टी APK से बचें।",
+        "अनावश्यक ऐप्स से कैमरा, माइक्रोफ़ोन, SMS और लोकेशन की अनुमति हटाएं।",
+        "चोरी या गुम होने पर डेटा मिटाने के लिए Find My Device सक्षम रखें।",
+        "मजबूत स्क्रीन लॉक PIN और बायोमेट्रिक सुरक्षा उपयोग करें।"
+      ],
       "red_flags": [
         "Battery draining rapidly or phone overheating when idle (a symptom of background spyware).",
         "Unexplained spikes in mobile data consumption.",
@@ -963,9 +1240,11 @@
       "responses_en": [
         "Keep mobile devices protected: Use strong PINs, review app permissions, only install from official app stores, and enable remote locate/wipe capabilities."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "स्मार्टफोन में बैंकिंग, UPI, ईमेल और बायोमेट्रिक डेटा होता है, इसलिए ऐप अनुमतियों और स्रोतों पर नियंत्रण बेहद ज़रूरी है।"
+      ],
       "pro_tip_en": "Rebooting your smartphone once a day flushes many zero-click, in-memory spyware implants that do not possess persistent boot storage.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "नियमित फोन रीस्टार्ट करने और केवल आधिकारिक स्टोर से ऐप्स लेने से स्पाइवेयर का जोखिम काफी घटता है।",
       "default_risk": 0.25
     },
     {
@@ -982,9 +1261,13 @@
         "Security incident steps",
         "How to report an incident"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "हैक होने पर क्या करें",
+        "गलत लिंक खुल गया क्या करें",
+        "तुरंत बचाव कदम"
+      ],
       "summary_en": "Immediate action can prevent a minor error from escalating into a full organizational breach. Don't panic, don't hide the mistake, and act quickly.",
-      "summary_hi": "",
+      "summary_hi": "संदिग्ध लिंक पर क्लिक करने या पासवर्ड साझा करने के बाद तुरंत सही कदम उठाने से बड़ा नुकसान रोका जा सकता है।",
       "action_steps_en": [
         "DISCONNECT IMMEDIATELY: Unplug the network cable (Ethernet) or turn off Wi-Fi on the affected device to halt malware transmission.",
         "CHANGE PASSWORDS (from a DIFFERENT, uncompromised device): Change the password for the affected account and terminate all other active sessions.",
@@ -992,16 +1275,23 @@
         "DO NOT DELETE EVIDENCE: Keep the phishing email, headers, and transaction timestamps so analysts can block the threat across the company.",
         "CONTACT YOUR BANK: If financial data or debit/credit cards were entered, notify the bank immediately to freeze the card."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "संक्रमित डिवाइस को तुरंत Wi-Fi/मोबाइल डेटा से डिस्कनेक्ट करें।",
+        "किसी अलग, सुरक्षित डिवाइस से प्रभावित खातों के पासवर्ड बदलें और सभी सत्र लॉग-आउट करें।",
+        "वित्तीय डेटा या OTP साझा हुआ हो तो तुरंत बैंक को कॉल कर कार्ड/UPI ब्लॉक कराएं।",
+        "भारत में राष्ट्रीय साइबर अपराध हेल्पलाइन 1930 पर कॉल करें या cybercrime.gov.in पर रिपोर्ट करें।"
+      ],
       "red_flags": [
         "Attempting to cover up the mistake or delay reporting—delays allow attackers time to establish persistence and steal data."
       ],
       "responses_en": [
         "Immediate steps: Disconnect the device from Wi-Fi/Ethernet, change your passwords from a clean device, report the incident to IT security right away, and preserve the suspicious message for evidence."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "संदिग्ध लिंक पर क्लिक करने या पासवर्ड साझा करने के बाद तुरंत सही कदम उठाने से बड़ा नुकसान रोका जा सकता है।"
+      ],
       "pro_tip_en": "Security teams deal with clicked links every single day. The faster you report it, the faster they can contain the impact and protect your colleagues.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "शर्म या डर के कारण घटना न छिपाएं—जितनी जल्दी रिपोर्ट करेंगे, नुकसान रोकना उतना आसान होगा।",
       "default_risk": 0.9
     },
     {
@@ -1016,9 +1306,13 @@
         "Unauthorized login detected",
         "Recover compromised account"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "अकाउंट टेकओवर क्या है",
+        "मेरा खाता हैक हो गया",
+        "ईमेल फॉरवर्डिंग नियम"
+      ],
       "summary_en": "Account takeover occurs when an unauthorized user gains access to your cloud account. Prompt session revocation and recovery audits are vital.",
-      "summary_hi": "",
+      "summary_hi": "अकाउंट टेकओवर तब होता है जब हमलावर आपके ईमेल या क्लाउड खाते पर कब्जा कर लेता है। तुरंत सत्र समाप्ति और रिकवरी ऑडिट जरूरी है।",
       "action_steps_en": [
         "Go to your account's Security settings and click 'Log out of all other sessions' / 'Revoke active devices'.",
         "Change your account password to a new, unique 16+ character passphrase.",
@@ -1026,7 +1320,11 @@
         "Check for malicious email forwarding rules (attackers frequently configure silent inbox rules to forward your sensitive emails to themselves).",
         "Enable an Authenticator App or Passkey for MFA."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "सुरक्षा सेटिंग्स में जाकर 'Log out of all other sessions' करें।",
+        "नया और अनोखा पासवर्ड सेट करें और Authenticator ऐप/पासकी चालू करें।",
+        "रिकवरी ईमेल, फोन नंबर और छिपे हुए ईमेल ऑटो-फॉरवर्डिंग नियम अवश्य जांचें।"
+      ],
       "red_flags": [
         "Sent emails or direct messages that you never wrote.",
         "Notifications of password resets or sign-ins originating from foreign countries or unfamiliar devices.",
@@ -1035,9 +1333,11 @@
       "responses_en": [
         "To reclaim a compromised account: Revoke all active sessions, change your password immediately, verify recovery details, check for hidden email forwarding rules, and enable MFA."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "अकाउंट टेकओवर तब होता है जब हमलावर आपके ईमेल या क्लाउड खाते पर कब्जा कर लेता है। तुरंत सत्र समाप्ति और रिकवरी ऑडिट जरूरी है।"
+      ],
       "pro_tip_en": "Always check your email forwarding rules after an account scare; sneaky forwarding rules are how attackers maintain quiet access even after password changes.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "खाता रिकवर करने के बाद इनबॉक्स के Forwarding Rules जांचना न भूलें—हैकर अक्सर चुपचाप ईमेल फॉरवर्ड कर देते हैं।",
       "default_risk": 0.25
     },
     {
@@ -1052,23 +1352,33 @@
         "How to protect my identity?",
         "Someone stole my identity"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "डेटा ब्रीच क्या है",
+        "पहचान की चोरी",
+        "मेरा डेटा लीक हो गया"
+      ],
       "summary_en": "Data breaches occur when corporate databases containing customer credentials or personal identifiable information (PII) are stolen or leaked online.",
-      "summary_hi": "",
+      "summary_hi": "डेटा ब्रीच में कंपनियों के डेटाबेस से ग्राहकों के पासवर्ड या व्यक्तिगत पहचान जानकारी (PII) लीक हो जाती है, जिससे पहचान चोरी का खतरा बढ़ता है।",
       "action_steps_en": [
         "Check HaveIBeenPwned.com to see if your email address or passwords have appeared in public data breaches.",
         "Place a FREE Credit Freeze with the three major credit bureaus (Equifax, Experian, TransUnion) to prevent criminals from opening unauthorized loans in your name.",
         "Change any passwords that match the leaked credentials immediately across all accounts.",
         "Set up transaction alerts on bank accounts and credit cards to detect fraudulent charges instantly."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "HaveIBeenPwned.com पर जांचें कि आपका ईमेल किसी लीक में शामिल है या नहीं।",
+        "लीक हुए पासवर्ड और जहाँ भी उन्हें दोबारा उपयोग किया गया था, तुरंत बदलें।",
+        "बैंक व क्रेडिट रिपोर्ट पर लेनदेन अलर्ट चालू रखें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "After a breach: Check your exposure on HaveIBeenPwned, change exposed passwords, turn on MFA, and place a free credit freeze across major credit reporting bureaus."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "डेटा ब्रीच में कंपनियों के डेटाबेस से ग्राहकों के पासवर्ड या व्यक्तिगत पहचान जानकारी (PII) लीक हो जाती है, जिससे पहचान चोरी का खतरा बढ़ता है।"
+      ],
       "pro_tip_en": "A credit freeze is free by law, takes 10 minutes to set up, and is the single most effective barrier against identity theft.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "हर खाते में अलग पासवर्ड रखने से एक डेटा ब्रीच का असर अन्य खातों पर नहीं पड़ता।",
       "default_risk": 0.25
     },
     {
@@ -1082,16 +1392,24 @@
         "Company data policy",
         "Accidental data leak prevention"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "शैडो IT क्या है",
+        "इनसाइडर थ्रेट",
+        "ऑफिस डेटा व्यक्तिगत ईमेल"
+      ],
       "summary_en": "Shadow IT is the use of unapproved hardware, cloud services, or software without the knowledge or approval of corporate IT. Insider threats stem from employees or contractors who misuse or accidentally leak internal data.",
-      "summary_hi": "",
+      "summary_hi": "शैडो IT का अर्थ कंपनी की अनुमति के बिना निजी ऐप, क्लाउड या अनधिकृत टूल्स का उपयोग करना है, जिससे डेटा लीक का खतरा बढ़ता है।",
       "action_steps_en": [
         "Never forward confidential company spreadsheets, code, or client lists to personal email or personal cloud storage.",
         "Request approval from IT before using new AI tools, software apps, or collaboration platforms.",
         "Understand that personal services lack enterprise security controls, DLP monitoring, and data retention compliance.",
         "Report inadvertent data leaks to IT security immediately so they can be contained."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "कंपनी के गोपनीय दस्तावेज़ या कोड कभी व्यक्तिगत ईमेल/ड्राइव पर न भेजें।",
+        "नए सॉफ्टवेयर या AI टूल के उपयोग से पहले IT टीम की अनुमति लें।",
+        "गलती से डेटा साझा होने पर तुरंत सुरक्षा टीम को सूचित करें।"
+      ],
       "red_flags": [
         "Pasting proprietary company source code, financial roadmaps, or customer PII into public AI tools.",
         "Sharing company Google Drive or OneDrive links configured with 'Anyone with the link can edit'."
@@ -1099,9 +1417,11 @@
       "responses_en": [
         "Avoid Shadow IT by using only authorized company tools for business data. Never forward company assets to personal accounts or unvetted cloud storage."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "शैडो IT का अर्थ कंपनी की अनुमति के बिना निजी ऐप, क्लाउड या अनधिकृत टूल्स का उपयोग करना है, जिससे डेटा लीक का खतरा बढ़ता है।"
+      ],
       "pro_tip_en": "Most insider data breaches are not malicious sabotage—they are well-meaning employees trying to work faster using unvetted personal tools.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "सुरक्षित कार्यप्रणाली के लिए हमेशा संस्था द्वारा अनुमोदित प्लेटफॉर्म का उपयोग करें।",
       "default_risk": 0.25
     },
     {
@@ -1118,22 +1438,33 @@
         "Quiz",
         "Ask me a question"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "क्विज़",
+        "परीक्षा",
+        "मेरा टेस्ट लो",
+        "साइबर क्विज़ शुरू करें"
+      ],
       "summary_en": "Interactive Cybersecurity Awareness Quiz Mode.",
-      "summary_hi": "",
+      "summary_hi": "कवच इंटरैक्टिव साइबर सुरक्षा क्विज़ मोड।",
       "action_steps_en": [
         "Answer the multiple-choice scenario questions to test your practical security instincts.",
         "Type the letter (A, B, C, or D) corresponding to your answer.",
         "Receive instant explanations and best practices."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "व्यावहारिक साइबर सुरक्षा परिदृश्यों का उत्तर देकर अपनी तैयारी जांचें।",
+        "सही विकल्प के लिए A, B, C या D चुनें।",
+        "प्रत्येक उत्तर के बाद तुरंत व्याख्या और सुरक्षा नियम प्राप्त करें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Let's test your cybersecurity instincts! Here is your scenario question:\n\n**Scenario**: You receive an email from 'IT Support <helpdesk@company-internal-portal.net>' stating your mailbox is full and you must click a link within 2 hours or your account will be deleted.\n\n**What should you do?**\n- **A)** Click the link and enter your credentials to clean your mailbox.\n- **B)** Forward the email to your personal account to test the link safely.\n- **C)** Ignore the email and delete it without telling anyone.\n- **D)** Check the sender's domain, do not click the link, and report it to your official IT security channel.\n\n*Reply with A, B, C, or D!*"
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "कवच इंटरैक्टिव साइबर सुरक्षा क्विज़ मोड।"
+      ],
       "pro_tip_en": "Frequent micro-quizzing increases security retention by over 70% compared to once-a-year compliance videos.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "नियमित छोटे क्विज़ अभ्यास से खतरों को पहचानने की क्षमता तेजी से बढ़ती है।",
       "default_risk": 0.25
     },
     {
@@ -1149,22 +1480,32 @@
         "Evaluate this email",
         "Phishing inspection"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "यह ईमेल जांचें",
+        "संदेश चेक करें",
+        "क्या यह फ़िशिंग है"
+      ],
       "summary_en": "CyberBot Phishing Inspection Engine.",
-      "summary_hi": "",
+      "summary_hi": "कवच फ़िशिंग एवं स्कैम विश्लेषक इंजन।",
       "action_steps_en": [
         "Paste the text, subject line, or sender address of the suspicious email or message directly into the chat.",
         "CyberBot will inspect it for artificial urgency, impersonation cues, credential harvesting keywords, and domain inconsistencies.",
         "You will receive a Risk Rating (Low, Medium, High, or Critical) with specific red flags."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "संदिग्ध ईमेल, SMS या लिंक टेक्स्ट को 'Phishing Inspector' टैब में पेस्ट करें।",
+        "सिस्टम जल्दबाजी, नकली डोमेन, संदिग्ध URL और मैलवेयर संकेतों की जांच करेगा।",
+        "आपको 0–100 जोखिम स्कोर और लाल झंडों की विस्तृत सूची मिलेगी।"
+      ],
       "red_flags": [],
       "responses_en": [
         "I can analyze suspicious messages! Please paste the email subject, sender address, and body text below (e.g., 'Analyze this: From: support@bank-alert.com, Urgent: Account suspended, click here...'). I'll evaluate the red flags and provide a threat assessment."
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "कवच फ़िशिंग एवं स्कैम विश्लेषक इंजन।"
+      ],
       "pro_tip_en": "Never paste real passwords, API tokens, or credit card numbers into any inspection tool.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "किसी भी जांच टूल में कभी अपना असली पासवर्ड, OTP या कार्ड नंबर पेस्ट न करें।",
       "default_risk": 0.7
     },
     {
@@ -1179,21 +1520,29 @@
         "Farewell",
         "Have a good day"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "अलविदा",
+        "बाय",
+        "धन्यवाद बाद में मिलेंगे"
+      ],
       "summary_en": "Session completion.",
-      "summary_hi": "",
+      "summary_hi": "सत्र समाप्त। सुरक्षित रहें!",
       "action_steps_en": [
         "Stay safe and remember: When in doubt, verify out-of-band!"
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "ऑनलाइन हमेशा सतर्क रहें और संदेह होने पर आधिकारिक चैनल से पुष्टि करें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Stay safe out there! Remember: think twice before you click, and always verify unexpected requests. Goodbye!",
         "Goodbye! Keep your software updated and your passwords strong. See you next time!"
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "सत्र समाप्त। सुरक्षित रहें!"
+      ],
       "pro_tip_en": "Stay alert, keep software updated, and verify before you click.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "क्लिक करने से पहले सोचें और जांचें—यही डिजिटल सुरक्षा की कुंजी है।",
       "default_risk": 0.25
     },
     {
@@ -1209,21 +1558,30 @@
         "Great explanation",
         "Thanks CyberBot"
       ],
-      "patterns_hi": [],
+      "patterns_hi": [
+        "धन्यवाद",
+        "शुक्रिया",
+        "थैंक्स",
+        "बहुत मदद मिली"
+      ],
       "summary_en": "User appreciation.",
-      "summary_hi": "",
+      "summary_hi": "आपका स्वागत है! साइबर जागरूकता साझा करके दूसरों की भी मदद करें।",
       "action_steps_en": [
         "Share these security practices with your team and colleagues."
       ],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "अपने परिवार और सहकर्मियों को भी OTP, UPI PIN और फ़िशिंग नियमों की जानकारी दें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "You're very welcome! Security is a team effort—feel free to ask whenever you encounter anything suspicious.",
         "Happy to help! Keep practicing strong digital habits, and stay safe online!"
       ],
-      "responses_hi": [],
+      "responses_hi": [
+        "आपका स्वागत है! साइबर जागरूकता साझा करके दूसरों की भी मदद करें।"
+      ],
       "pro_tip_en": "A culture of security thrives when everyone helps each other stay safe.",
-      "pro_tip_hi": "",
+      "pro_tip_hi": "जागरूक समुदाय ही साइबर अपराधियों के खिलाफ सबसे मजबूत रक्षा कवच है।",
       "default_risk": 0.25
     },
     {
@@ -1271,7 +1629,12 @@
       "summary_en": "Comprehensive guidance on OTP & Banking Fraud based on Kavach Cybersecurity Platform guidelines.",
       "summary_hi": "कवच साइबर सुरक्षा दिशानिर्देशों पर आधारित OTP और बैंकिंग धोखाधड़ी से बचाव की विस्तृत जानकारी।",
       "action_steps_en": [],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "कॉल या SMS पर कभी भी OTP, CVV, ATM PIN या नेट-बैंकिंग पासवर्ड साझा न करें।",
+        "KYC अपडेट के नाम पर AnyDesk, TeamViewer या QuickSupport जैसे ऐप इंस्टॉल न करें।",
+        "संदिग्ध कॉल आने पर फोन काटें और कार्ड के पीछे दिए आधिकारिक नंबर पर स्वयं कॉल करें।",
+        "गलती से OTP साझा होने पर तुरंत बैंक को सूचित करें और 1930 पर रिपोर्ट दर्ज करें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Banks do not need your OTP over a call. Contact the bank yourself through a trusted channel.",
@@ -1347,7 +1710,12 @@
       "summary_en": "Comprehensive guidance on UPI Scams based on Kavach Cybersecurity Platform guidelines.",
       "summary_hi": "कवच साइबर सुरक्षा दिशानिर्देशों पर आधारित UPI धोखाधड़ी से बचाव की विस्तृत जानकारी।",
       "action_steps_en": [],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "याद रखें: पैसे प्राप्त करने के लिए कभी भी UPI PIN दर्ज करने की आवश्यकता नहीं होती।",
+        "रिफंड पाने के नाम पर भेजे गए QR कोड को स्कैन न करें और अनपेक्षित Collect Request अस्वीकार करें।",
+        "PIN डालने से पहले स्क्रीन पर प्राप्तकर्ता का नाम और राशि ध्यान से जांचें।",
+        "भुगतान की पुष्टि स्क्रीनशॉट से नहीं, बल्कि अपने UPI/बैंक ऐप के लेनदेन इतिहास से करें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "A UPI PIN authorizes money leaving your account; it is not needed to receive money.",
@@ -1395,13 +1763,7 @@
         "A support agent asks you to tell them your account password to fix a problem. What should you do?",
         "What does multi-factor authentication add to an account?",
         "You are creating a password for an important account. Which should you avoid?",
-        "You suspect someone else knows your password. What is the best response?",
-        "what is a strong password",
-        "how to create a strong password",
-        "password security tips",
-        "what is a passphrase",
-        "password manager definition",
-        "why unique passwords matter"
+        "You suspect someone else knows your password. What is the best response?"
       ],
       "patterns_hi": [
         "पासवर्ड क्या है?",
@@ -1417,14 +1779,16 @@
         "सपोर्ट एजेंट समस्या ठीक करने के लिए खाते का पासवर्ड बताने को कहता है। क्या करें?",
         "मल्टी-फैक्टर प्रमाणीकरण खाते में क्या जोड़ता है?",
         "महत्वपूर्ण खाते के लिए पासवर्ड बनाते समय किससे बचें?",
-        "आपको संदेह है कि किसी और को आपका पासवर्ड पता है। क्या करें?",
-        "पासवर्ड सुरक्षा क्या है",
-        "मजबूत पासवर्ड कैसे बनाएं"
+        "आपको संदेह है कि किसी और को आपका पासवर्ड पता है। क्या करें?"
       ],
       "summary_en": "Comprehensive guidance on Passwords based on Kavach Cybersecurity Platform guidelines.",
       "summary_hi": "कवच साइबर सुरक्षा दिशानिर्देशों पर आधारित पासवर्ड से बचाव की विस्तृत जानकारी।",
       "action_steps_en": [],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "हर महत्वपूर्ण खाते के लिए लंबा और अलग पासवर्ड या पासफ़्रेज़ रखें।",
+        "पासवर्ड मैनेजर का उपयोग करें और सभी मुख्य खातों पर MFA/पासकी चालू करें।",
+        "डेटा लीक की सूचना मिलते ही प्रभावित और दोहराए गए पासवर्ड तुरंत बदलें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Unique passwords prevent one exposed account from unlocking others.",
@@ -1499,7 +1863,11 @@
       "summary_en": "Comprehensive guidance on Fake Websites based on Kavach Cybersecurity Platform guidelines.",
       "summary_hi": "कवच साइबर सुरक्षा दिशानिर्देशों पर आधारित नकली वेबसाइट से बचाव की विस्तृत जानकारी।",
       "action_steps_en": [],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "लॉगिन या भुगतान से पहले डोमेन की वर्तनी और सही TLD (.gov.in, .com आदि) जांचें।",
+        "बैंकिंग वेबसाइटों को बुकमार्क करके खोलें, विज्ञापन या SMS लिंक से नहीं।",
+        "केवल पैडलॉक (HTTPS) देखकर वेबसाइट को असली न मानें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Independent navigation reduces the risk of landing on a lookalike login page.",
@@ -1573,7 +1941,11 @@
       "summary_en": "Comprehensive guidance on Shopping Scams based on Kavach Cybersecurity Platform guidelines.",
       "summary_hi": "कवच साइबर सुरक्षा दिशानिर्देशों पर आधारित शॉपिंग धोखाधड़ी से बचाव की विस्तृत जानकारी।",
       "action_steps_en": [],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "अविश्वसनीय भारी छूट (80–90% ऑफ) वाले अनजान स्टोर से पहले कंपनी की समीक्षा जांचें।",
+        "एस्क्रो सुरक्षा के बिना अनजान विक्रेता को सीधे UPI/बैंक ट्रांसफर करने से बचें।",
+        "खरीदारी केवल विश्वसनीय और सत्यापित प्लेटफॉर्म से करें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Extreme discounts and personal payment requests can signal a scam. Verify before paying.",
@@ -1621,12 +1993,7 @@
         "You must access a sensitive work resource while traveling. What should you use?",
         "A stranger offers a USB charging cable at an airport. What is safest?",
         "What is a safer alternative to using an unknown hotspot for banking?",
-        "A site asks you to install a certificate or profile to use free Wi-Fi. What should you do?",
-        "what are public wifi risks",
-        "is public wifi safe",
-        "what is an evil twin attack",
-        "public wifi dangers",
-        "using vpn on public wifi"
+        "A site asks you to install a certificate or profile to use free Wi-Fi. What should you do?"
       ],
       "patterns_hi": [
         "सार्वजनिक Wi-Fi क्या है?",
@@ -1642,13 +2009,16 @@
         "यात्रा के दौरान संवेदनशील कार्य संसाधन खोलना जरूरी है। क्या उपयोग करें?",
         "एयरपोर्ट पर अजनबी USB चार्जिंग केबल देता है। सबसे सुरक्षित क्या है?",
         "बैंकिंग के लिए अनजान हॉटस्पॉट का सुरक्षित विकल्प क्या है?",
-        "मुफ्त Wi-Fi उपयोग करने के लिए साइट प्रमाणपत्र या प्रोफाइल इंस्टॉल करने को कहती है। क्या करें?",
-        "सार्वजनिक वाईफाई के खतरे"
+        "मुफ्त Wi-Fi उपयोग करने के लिए साइट प्रमाणपत्र या प्रोफाइल इंस्टॉल करने को कहती है। क्या करें?"
       ],
       "summary_en": "Comprehensive guidance on Public Wi-Fi based on Kavach Cybersecurity Platform guidelines.",
       "summary_hi": "कवच साइबर सुरक्षा दिशानिर्देशों पर आधारित सार्वजनिक Wi-Fi से बचाव की विस्तृत जानकारी।",
       "action_steps_en": [],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "पब्लिक Wi-Fi पर ऑनलाइन बैंकिंग, UPI या पासवर्ड लॉगिन करने से बचें।",
+        "ऑटो-कनेक्ट Wi-Fi और फ़ाइल शेयरिंग बंद रखें।",
+        "संवेदनशील कार्य के लिए मोबाइल डेटा हॉटस्पॉट या विश्वसनीय VPN उपयोग करें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Avoid sensitive activity on networks you do not control; use a trusted connection when possible.",
@@ -1722,7 +2092,11 @@
       "summary_en": "Comprehensive guidance on Job Scams based on Kavach Cybersecurity Platform guidelines.",
       "summary_hi": "कवच साइबर सुरक्षा दिशानिर्देशों पर आधारित नौकरी धोखाधड़ी से बचाव की विस्तृत जानकारी।",
       "action_steps_en": [],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "नौकरी, इंटरव्यू या लैपटॉप के नाम पर कभी भी अग्रिम रजिस्ट्रेशन शुल्क न दें।",
+        "आधिकारिक कंपनी करियर पेज और डोमेन ईमेल से भर्ती की पुष्टि करें।",
+        "अनजान Telegram/WhatsApp रिक्रूटर को आधार, पैन या बैंक पासबुक न भेजें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Upfront fees for a promised job are a warning sign. Verify the employer independently.",
@@ -1796,7 +2170,11 @@
       "summary_en": "Comprehensive guidance on QR Code Scams based on Kavach Cybersecurity Platform guidelines.",
       "summary_hi": "कवच साइबर सुरक्षा दिशानिर्देशों पर आधारित QR कोड धोखाधड़ी से बचाव की विस्तृत जानकारी।",
       "action_steps_en": [],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "पैसा पाने या कैशबैक क्लेम करने के लिए कभी भी QR कोड स्कैन न करें।",
+        "सार्वजनिक दुकान या पार्किंग के QR स्टिकर पर चिपकाए गए नकली स्टिकर से सावधान रहें।",
+        "स्कैन के बाद हमेशा दिखाए गए प्राप्तकर्ता का नाम और राशि जांचें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "A PIN prompt usually authorizes a payment. Do not enter it to receive money.",
@@ -1870,7 +2248,11 @@
       "summary_en": "Comprehensive guidance on Social Media based on Kavach Cybersecurity Platform guidelines.",
       "summary_hi": "कवच साइबर सुरक्षा दिशानिर्देशों पर आधारित सोशल मीडिया से बचाव की विस्तृत जानकारी।",
       "action_steps_en": [],
-      "action_steps_hi": [],
+      "action_steps_hi": [
+        "सभी सोशल मीडिया खातों पर Authenticator ऐप आधारित 2FA चालू करें।",
+        "नकली गिवअवे, लॉटरी या 'कॉपीराइट स्ट्राइक' फ़िशिंग संदेशों में लॉगिन न करें।",
+        "जन्मतिथि, फोन नंबर और निजी जानकारी सार्वजनिक प्रोफाइल से छिपाकर रखें।"
+      ],
       "red_flags": [],
       "responses_en": [
         "Impersonation accounts use stolen photos. Verify unusual money requests outside the account.",
