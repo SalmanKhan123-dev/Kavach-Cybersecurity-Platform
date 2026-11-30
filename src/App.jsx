@@ -20,7 +20,7 @@ const PageLoader = () => (
 const App = () => {
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
+      <div className="min-h-screen bg-slate-50 text-slate-900 transition-colors duration-300 dark:bg-[#050816] dark:text-slate-100">
         <Navbar />
 
         <main>

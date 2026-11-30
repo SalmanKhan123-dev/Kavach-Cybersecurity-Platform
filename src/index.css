@@ -2,16 +2,30 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-html {
-  scroll-behavior: smooth;
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
 
-body {
-  margin: 0;
-  min-width: 320px;
-  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
+  body {
+    margin: 0;
+    min-width: 320px;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  .dark body {
+    background-color: #050816;
+    color: #f8fafc;
+  }
+
+  ::selection {
+    background-color: rgba(14, 165, 233, 0.25);
+    color: inherit;
+  }
 }
 
 * {
@@ -20,15 +34,31 @@ body {
 
 .cyber-grid-bg {
   background-image:
-    linear-gradient(to right, rgba(6, 182, 212, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(6, 182, 212, 0.06) 1px, transparent 1px);
-  background-size: 40px 40px;
+    radial-gradient(circle at 20% 15%, rgba(6, 182, 212, 0.10), transparent 42%),
+    radial-gradient(circle at 82% 22%, rgba(99, 102, 241, 0.10), transparent 40%),
+    linear-gradient(to right, rgba(14, 165, 233, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 102, 241, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 42px 42px, 42px 42px;
 }
 
 .dark .cyber-grid-bg {
   background-image:
-    linear-gradient(to right, rgba(34, 211, 238, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(34, 211, 238, 0.05) 1px, transparent 1px);
+    radial-gradient(circle at 18% 18%, rgba(34, 211, 238, 0.12), transparent 42%),
+    radial-gradient(circle at 84% 24%, rgba(129, 140, 248, 0.13), transparent 44%),
+    radial-gradient(circle at 55% 85%, rgba(192, 132, 252, 0.08), transparent 45%),
+    linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(129, 140, 248, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 42px 42px, 42px 42px;
+}
+
+.kavach-btn-primary {
+  background-image: linear-gradient(135deg, #06b6d4 0%, #0ea5e9 45%, #4f46e5 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 25px -8px rgba(14, 165, 233, 0.45);
+}
+
+.kavach-btn-primary:hover {
+  filter: brightness(1.08);
 }
 
 @keyframes kavach-scan {

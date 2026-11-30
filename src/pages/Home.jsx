@@ -92,6 +92,40 @@ const THREAT_ICONS = {
   "public-wifi": Wifi,
 };
 
+const STEP_ACCENTS = [
+  "bg-cyan-500/12 text-cyan-700 dark:text-cyan-300",
+  "bg-indigo-500/12 text-indigo-700 dark:text-indigo-300",
+  "bg-violet-500/12 text-violet-700 dark:text-violet-300",
+  "bg-emerald-500/12 text-emerald-700 dark:text-emerald-300",
+];
+
+const THREAT_ACCENTS = {
+  upi: {
+    icon: "bg-indigo-500/12 text-indigo-600 dark:text-indigo-400",
+    hover: "hover:border-indigo-400/70",
+  },
+  "otp-banking": {
+    icon: "bg-rose-500/12 text-rose-600 dark:text-rose-400",
+    hover: "hover:border-rose-400/70",
+  },
+  phishing: {
+    icon: "bg-amber-500/12 text-amber-600 dark:text-amber-400",
+    hover: "hover:border-amber-400/70",
+  },
+  passwords: {
+    icon: "bg-emerald-500/12 text-emerald-600 dark:text-emerald-400",
+    hover: "hover:border-emerald-400/70",
+  },
+  "online-shopping": {
+    icon: "bg-violet-500/12 text-violet-600 dark:text-violet-400",
+    hover: "hover:border-violet-400/70",
+  },
+  "public-wifi": {
+    icon: "bg-sky-500/12 text-sky-600 dark:text-sky-400",
+    hover: "hover:border-sky-400/70",
+  },
+};
+
 const Home = () => {
   const { language } = useLanguage();
   const isHi = language === "hi";
@@ -191,7 +225,7 @@ const Home = () => {
             <div className="mt-8 flex flex-wrap gap-3.5">
               <Link
                 to="/awareness"
-                className="group inline-flex items-center gap-2 rounded-xl bg-cyan-500 px-6 py-3.5 text-sm font-bold text-slate-950 shadow-lg shadow-cyan-500/20 transition hover:bg-cyan-400"
+                className="kavach-btn-primary group inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm font-bold transition"
               >
                 <PlayCircle size={19} />
                 {h.startLearning}
@@ -203,7 +237,7 @@ const Home = () => {
 
               <Link
                 to="/chatbot?tab=analyzer"
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white/80 px-6 py-3.5 text-sm font-bold text-slate-800 backdrop-blur transition hover:border-cyan-400 hover:text-cyan-600 dark:border-slate-700 dark:bg-slate-900/80 dark:text-white dark:hover:border-cyan-500 dark:hover:text-cyan-400"
+                className="inline-flex items-center gap-2 rounded-xl border border-indigo-200 bg-white/85 px-6 py-3.5 text-sm font-bold text-slate-800 backdrop-blur transition hover:border-indigo-400 hover:text-indigo-600 dark:border-indigo-500/25 dark:bg-slate-900/80 dark:text-white dark:hover:border-cyan-400 dark:hover:text-cyan-300"
               >
                 <FileSearch size={19} />
                 {h.takeAssessment}
@@ -212,32 +246,32 @@ const Home = () => {
 
             {/* Key Platform Metrics */}
             <div className="mt-10 grid max-w-xl grid-cols-2 gap-4 sm:grid-cols-4">
-              <div className="rounded-2xl border border-slate-200/80 bg-white/75 p-3.5 backdrop-blur dark:border-slate-800 dark:bg-slate-900/60">
-                <p className="text-2xl font-black text-slate-900 dark:text-white">
+              <div className="rounded-2xl border border-cyan-500/20 bg-white/80 p-3.5 backdrop-blur dark:border-cyan-500/20 dark:bg-slate-900/65">
+                <p className="text-2xl font-black text-cyan-600 dark:text-cyan-400">
                   {totalVideos}
                 </p>
                 <p className="text-xs text-slate-500 dark:text-slate-400">
                   {h.awarenessVideos}
                 </p>
               </div>
-              <div className="rounded-2xl border border-slate-200/80 bg-white/75 p-3.5 backdrop-blur dark:border-slate-800 dark:bg-slate-900/60">
-                <p className="text-2xl font-black text-slate-900 dark:text-white">
+              <div className="rounded-2xl border border-indigo-500/20 bg-white/80 p-3.5 backdrop-blur dark:border-indigo-500/20 dark:bg-slate-900/65">
+                <p className="text-2xl font-black text-indigo-600 dark:text-indigo-400">
                   110
                 </p>
                 <p className="text-xs text-slate-500 dark:text-slate-400">
                   {h.cyberChallenges}
                 </p>
               </div>
-              <div className="rounded-2xl border border-slate-200/80 bg-white/75 p-3.5 backdrop-blur dark:border-slate-800 dark:bg-slate-900/60">
-                <p className="text-2xl font-black text-slate-900 dark:text-white">
+              <div className="rounded-2xl border border-violet-500/20 bg-white/80 p-3.5 backdrop-blur dark:border-violet-500/20 dark:bg-slate-900/65">
+                <p className="text-2xl font-black text-violet-600 dark:text-violet-400">
                   1.34M
                 </p>
                 <p className="text-xs text-slate-500 dark:text-slate-400">
                   {isHi ? "स्थानीय AI मॉडल" : "Local AI Params"}
                 </p>
               </div>
-              <div className="rounded-2xl border border-slate-200/80 bg-white/75 p-3.5 backdrop-blur dark:border-slate-800 dark:bg-slate-900/60">
-                <p className="text-2xl font-black text-slate-900 dark:text-white">
+              <div className="rounded-2xl border border-emerald-500/20 bg-white/80 p-3.5 backdrop-blur dark:border-emerald-500/20 dark:bg-slate-900/65">
+                <p className="text-2xl font-black text-emerald-600 dark:text-emerald-400">
                   2
                 </p>
                 <p className="text-xs text-slate-500 dark:text-slate-400">
@@ -450,14 +484,18 @@ const Home = () => {
           </div>
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {howItWorksSteps.map((item) => (
+            {howItWorksSteps.map((item, idx) => (
               <Link
                 key={item.step}
                 to={item.to}
-                className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-cyan-400 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900/60"
+                className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-indigo-400 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900/65"
               >
                 <div>
-                  <span className="inline-block rounded-lg bg-cyan-500/10 px-2.5 py-1 font-mono text-xs font-black text-cyan-500">
+                  <span
+                    className={`inline-block rounded-lg px-2.5 py-1 font-mono text-xs font-black ${
+                      STEP_ACCENTS[idx % STEP_ACCENTS.length]
+                    }`}
+                  >
                     STEP {item.step}
                   </span>
                   <h3 className="mt-4 text-lg font-bold">
@@ -468,7 +506,7 @@ const Home = () => {
                   </p>
                 </div>
 
-                <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-cyan-500">
+                <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-sky-600 dark:text-cyan-400">
                   {item.cta[language]}
                   <ArrowRight
                     size={15}
@@ -511,18 +549,24 @@ const Home = () => {
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {everydayThreats.map((threat) => {
               const Icon = THREAT_ICONS[threat.categoryId] || ShieldCheck;
+              const accent = THREAT_ACCENTS[threat.categoryId] || {
+                icon: "bg-cyan-500/10 text-cyan-500",
+                hover: "hover:border-cyan-400",
+              };
               return (
                 <Link
                   key={threat.categoryId}
                   to={`/assessment?category=${threat.categoryId}`}
-                  className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-cyan-400 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900/70"
+                  className={`group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900/70 ${accent.hover}`}
                 >
                   <div>
                     <div className="flex items-center justify-between">
-                      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-500/10 text-cyan-500">
+                      <span
+                        className={`flex h-10 w-10 items-center justify-center rounded-xl ${accent.icon}`}
+                      >
                         <Icon size={20} />
                       </span>
-                      <span className="text-xs font-semibold text-slate-400 group-hover:text-cyan-500">
+                      <span className="text-xs font-semibold text-slate-400 group-hover:text-sky-500 dark:group-hover:text-cyan-400">
                         {isHi ? "10 प्रश्न →" : "10 Questions →"}
                       </span>
                     </div>
@@ -535,7 +579,7 @@ const Home = () => {
                     </p>
                   </div>
 
-                  <div className="mt-4 rounded-xl border border-amber-500/20 bg-amber-500/5 px-3.5 py-2.5 text-xs font-semibold leading-5 text-amber-700 dark:text-amber-300">
+                  <div className="mt-4 rounded-xl border border-amber-500/20 bg-amber-500/8 px-3.5 py-2.5 text-xs font-semibold leading-5 text-amber-800 dark:text-amber-300">
                     {threat.goldenRule[language]}
                   </div>
                 </Link>
@@ -623,7 +667,7 @@ const Home = () => {
 
                 <div className="h-3 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
                   <div
-                    className="h-full rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 transition-all duration-700"
+                    className="h-full rounded-full bg-gradient-to-r from-cyan-400 via-indigo-500 to-violet-500 transition-all duration-700"
                     style={{ width: `${summary.readinessScore}%` }}
                   />
                 </div>
@@ -648,7 +692,7 @@ const Home = () => {
 
                   <Link
                     to={nextAction.to}
-                    className="group ml-auto inline-flex items-center gap-2 rounded-xl bg-cyan-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400"
+                    className="kavach-btn-primary group ml-auto inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition"
                   >
                     {nextAction.label}
                     <ArrowRight
@@ -669,9 +713,9 @@ const Home = () => {
 
       <section className="border-t border-slate-200 py-16 dark:border-slate-800">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="flex flex-col items-start justify-between gap-8 rounded-3xl border border-purple-500/20 bg-gradient-to-r from-slate-900 via-slate-900 to-cyan-950 p-8 text-white shadow-xl lg:flex-row lg:items-center lg:p-10">
+          <div className="flex flex-col items-start justify-between gap-8 rounded-3xl border border-indigo-500/25 bg-gradient-to-r from-[#091026] via-[#131b3a] to-[#23174a] p-8 text-white shadow-2xl lg:flex-row lg:items-center lg:p-10">
             <div className="max-w-2xl">
-              <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs font-bold text-cyan-300">
+              <div className="inline-flex items-center gap-2 rounded-full border border-violet-400/35 bg-violet-500/15 px-3 py-1 text-xs font-bold text-violet-200">
                 <Sparkles size={13} />
                 {isHi
                   ? "100% निजी • कोई क्लाउड डेटा शेयरिंग नहीं"

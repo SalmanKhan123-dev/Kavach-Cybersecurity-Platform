@@ -308,29 +308,29 @@ const Chatbot = () => {
   };
 
   return (
-    <div className="relative min-h-[calc(100vh-73px)] overflow-hidden bg-slate-50 text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
+    <div className="relative min-h-[calc(100vh-73px)] overflow-hidden bg-slate-50 text-slate-900 transition-colors duration-300 dark:bg-[#050816] dark:text-white">
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
-        <div className="absolute left-1/4 top-10 h-72 w-72 rounded-full bg-cyan-500/10 blur-3xl" />
-        <div className="absolute right-1/4 top-1/3 h-96 w-96 rounded-full bg-purple-500/10 blur-3xl" />
-        <div className="absolute bottom-10 left-1/3 h-64 w-64 rounded-full bg-blue-500/10 blur-3xl" />
+        <div className="absolute left-1/4 top-10 h-72 w-72 rounded-full bg-cyan-500/12 blur-3xl" />
+        <div className="absolute right-1/4 top-1/3 h-96 w-96 rounded-full bg-violet-500/12 blur-3xl" />
+        <div className="absolute bottom-10 left-1/3 h-64 w-64 rounded-full bg-indigo-500/12 blur-3xl" />
       </div>
 
       <div className="mx-auto flex h-[calc(100vh-73px)] max-w-6xl flex-col p-4 sm:p-6">
         {/* HEADER / CONTROL BAR */}
-        <div className="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white/80 p-4 shadow-sm backdrop-blur dark:border-slate-800 dark:bg-slate-900/80">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white/85 p-4 shadow-sm backdrop-blur dark:border-indigo-500/15 dark:bg-slate-900/80">
           <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-cyan-500/30 bg-cyan-500/10 text-cyan-500 dark:text-cyan-400">
+            <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-violet-500/30 bg-gradient-to-br from-cyan-500/15 to-violet-500/15 text-violet-600 dark:text-violet-400">
               <Bot size={26} strokeWidth={1.7} />
             </div>
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <h1 className="text-base font-black sm:text-lg">
-                  Kav<span className="text-cyan-500">aCh</span>{" "}
-                  <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+                  Kav<span className="bg-gradient-to-r from-cyan-500 to-indigo-500 bg-clip-text text-transparent">ach</span>{" "}
+                  <span className="bg-gradient-to-r from-violet-500 to-indigo-500 bg-clip-text text-transparent">
                     AI Assistant
                   </span>
                 </h1>
-                <span className="rounded-full border border-cyan-500/20 bg-cyan-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-cyan-500 dark:text-cyan-400">
+                <span className="rounded-full border border-violet-500/25 bg-violet-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-violet-700 dark:text-violet-300">
                   {t.onlineBadge}
                 </span>
               </div>
@@ -465,7 +465,7 @@ const Chatbot = () => {
                   <div
                     className={`group relative max-w-[85%] rounded-2xl px-4 py-3 text-sm leading-relaxed shadow-sm sm:max-w-[78%] ${
                       m.sender === "user"
-                        ? "rounded-br-none bg-gradient-to-r from-cyan-500 to-blue-600 text-white"
+                        ? "rounded-br-none bg-gradient-to-r from-cyan-500 via-sky-500 to-indigo-600 text-white"
                         : m.isEmergency
                         ? "rounded-bl-none border border-rose-500/40 bg-rose-500/5"
                         : m.isError
@@ -586,7 +586,7 @@ const Chatbot = () => {
                 <button
                   type="submit"
                   disabled={loading || !input.trim()}
-                  className="flex items-center justify-center rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 px-5 text-white shadow-md shadow-cyan-500/20 transition hover:opacity-90 disabled:opacity-50"
+                  className="kavach-btn-primary flex items-center justify-center rounded-xl px-5 transition disabled:opacity-50"
                 >
                   <Send size={18} />
                 </button>
@@ -662,7 +662,7 @@ const Chatbot = () => {
                 <button
                   onClick={handleInspect}
                   disabled={analyzing || !analyzerText.trim()}
-                  className="flex items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 px-6 py-2.5 text-sm font-semibold text-white shadow-md shadow-cyan-500/20 transition hover:opacity-90 disabled:opacity-50"
+                  className="kavach-btn-primary flex items-center gap-2 rounded-xl px-6 py-2.5 text-sm font-semibold transition disabled:opacity-50"
                 >
                   <Sparkles size={16} />
                   <span>

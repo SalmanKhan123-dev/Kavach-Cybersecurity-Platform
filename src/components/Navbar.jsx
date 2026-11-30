@@ -48,7 +48,7 @@ const Navbar = () => {
     .join("");
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/90 backdrop-blur-xl dark:border-slate-800/60 dark:bg-slate-950/90">
+    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/85 backdrop-blur-xl dark:border-indigo-500/15 dark:bg-[#050816]/85">
       <nav className="mx-auto max-w-7xl px-6">
         <div className="flex h-[72px] items-center justify-between gap-4">
           <Link to="/" className="shrink-0">
@@ -67,8 +67,8 @@ const Navbar = () => {
                   className={({ isActive }) =>
                     `inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-sm transition ${
                       isActive
-                        ? "bg-cyan-500/10 font-semibold text-cyan-600 dark:text-cyan-400"
-                        : "text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-900 dark:hover:text-white"
+                        ? "bg-gradient-to-r from-cyan-500/15 to-indigo-500/15 font-semibold text-sky-700 ring-1 ring-sky-500/20 dark:text-cyan-300 dark:ring-cyan-400/25"
+                        : "text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-900/80 dark:hover:text-white"
                     }`
                   }
                 >
@@ -83,7 +83,7 @@ const Navbar = () => {
           <div className="flex items-center gap-2">
             <Link
               to="/chatbot?tab=analyzer"
-              className="hidden items-center gap-1.5 rounded-xl bg-cyan-500/10 px-3 py-2 text-xs font-bold text-cyan-600 transition hover:bg-cyan-500 hover:text-slate-950 xl:inline-flex dark:text-cyan-400"
+              className="hidden items-center gap-1.5 rounded-xl border border-rose-500/20 bg-rose-500/10 px-3 py-2 text-xs font-bold text-rose-600 transition hover:bg-rose-500 hover:text-white xl:inline-flex dark:text-rose-400"
             >
               <FileSearch size={14} />
               <span>{isHi ? "स्कैम जांचें" : "Scan Scam"}</span>
@@ -92,18 +92,18 @@ const Navbar = () => {
             <NavLink
               to="/profile"
               className={({ isActive }) =>
-                `hidden items-center gap-2 rounded-xl border px-3 py-1.5 text-xs font-bold transition sm:inline-flex ${
+                `hidden items-center gap-2 rounded-xl border px-3.5 py-1.5 text-xs font-bold transition sm:inline-flex ${
                   isActive
-                    ? "border-cyan-500 bg-cyan-500/10 text-cyan-600 dark:text-cyan-400"
+                    ? "border-indigo-500/40 bg-indigo-500/15 text-indigo-700 dark:text-indigo-300"
                     : isAuthenticated
-                    ? "border-slate-200 bg-slate-50 text-slate-800 hover:border-cyan-400 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
-                    : "border-cyan-500/30 bg-cyan-500 text-slate-950 hover:bg-cyan-400"
+                    ? "border-slate-200 bg-slate-50 text-slate-800 hover:border-sky-400 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                    : "kavach-btn-primary border-transparent"
                 }`
               }
             >
               {isAuthenticated ? (
                 <>
-                  <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-400 to-blue-600 text-[10px] font-black text-slate-950">
+                  <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-400 via-sky-500 to-indigo-600 text-[10px] font-black text-white">
                     {initials || <User size={12} />}
                   </span>
                   <span className="max-w-[90px] truncate">{firstName}</span>

@@ -184,6 +184,39 @@ const Challenges = () => {
     },
   ];
 
+  const CHALLENGE_ACCENTS = {
+    "live-threat-radar": {
+      icon: "bg-rose-500/12 text-rose-500",
+      card: "hover:border-rose-400/70 hover:shadow-rose-500/10",
+      btn: "bg-rose-500/10 text-rose-600 hover:bg-rose-500 hover:text-white dark:text-rose-400",
+    },
+    "url-detective": {
+      icon: "bg-violet-500/12 text-violet-500",
+      card: "hover:border-violet-400/70 hover:shadow-violet-500/10",
+      btn: "bg-violet-500/10 text-violet-600 hover:bg-violet-500 hover:text-white dark:text-violet-400",
+    },
+    "phishing-inbox": {
+      icon: "bg-sky-500/12 text-sky-500",
+      card: "hover:border-sky-400/70 hover:shadow-sky-500/10",
+      btn: "bg-sky-500/10 text-sky-700 hover:bg-sky-500 hover:text-white dark:text-sky-400",
+    },
+    "scam-buster": {
+      icon: "bg-amber-500/12 text-amber-500",
+      card: "hover:border-amber-400/70 hover:shadow-amber-500/10",
+      btn: "bg-amber-500/10 text-amber-700 hover:bg-amber-500 hover:text-slate-950 dark:text-amber-400",
+    },
+    "account-shield": {
+      icon: "bg-emerald-500/12 text-emerald-500",
+      card: "hover:border-emerald-400/70 hover:shadow-emerald-500/10",
+      btn: "bg-emerald-500/10 text-emerald-700 hover:bg-emerald-500 hover:text-white dark:text-emerald-400",
+    },
+    "expert-assessment": {
+      icon: "bg-indigo-500/12 text-indigo-500",
+      card: "hover:border-indigo-400/70 hover:shadow-indigo-500/10",
+      btn: "kavach-btn-primary",
+    },
+  };
+
   const visibleChallenges =
     difficultyFilter === "All"
       ? challenges
@@ -319,27 +352,28 @@ const Challenges = () => {
             {visibleChallenges.map((challenge) => {
               const Icon = challenge.icon;
               const stats = savedChallenges[challenge.id];
+              const accent = CHALLENGE_ACCENTS[challenge.id] || CHALLENGE_ACCENTS["phishing-inbox"];
 
               return (
                 <div
                   key={challenge.id}
-                  className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1.5 hover:border-cyan-400 hover:shadow-xl hover:shadow-cyan-500/10 dark:border-slate-800 dark:bg-slate-900/60"
+                  className={`group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1.5 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900/70 ${accent.card}`}
                 >
                   <div>
                     <div className="flex items-start justify-between gap-3">
-                      <div className="relative flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-500/10 text-cyan-400 transition group-hover:scale-110">
+                      <div className={`relative flex h-12 w-12 items-center justify-center rounded-xl transition group-hover:scale-110 ${accent.icon}`}>
                         <Icon size={24} />
                       </div>
 
                       <div className="flex flex-wrap items-center justify-end gap-1.5">
                         {challenge.isLiveAnimated && (
-                          <span className="inline-flex items-center gap-1 rounded-full bg-purple-500/10 px-2.5 py-1 text-[11px] font-bold text-purple-500">
+                          <span className="inline-flex items-center gap-1 rounded-full bg-violet-500/12 px-2.5 py-1 text-[11px] font-bold text-violet-600 dark:text-violet-400">
                             <Sparkles size={11} />
                             {isHi ? "नया • लाइव" : "New • Interactive"}
                           </span>
                         )}
                         {stats?.completed && (
-                          <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2.5 py-1 text-xs font-semibold text-emerald-500">
+                          <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2.5 py-1 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
                             <CheckCircle2 size={13} />
                             {stats.bestPercentage}%
                           </span>
@@ -357,7 +391,7 @@ const Challenges = () => {
                     </p>
 
                     <div className="mt-4 space-y-1.5 rounded-xl bg-slate-50 p-3.5 text-xs text-slate-600 dark:bg-slate-950/70 dark:text-slate-400">
-                      <p className="font-semibold text-cyan-600 dark:text-cyan-400">
+                      <p className="font-semibold text-sky-600 dark:text-cyan-400">
                         {challenge.duration}
                       </p>
                       {challenge.highlights.map((item, idx) => (
@@ -369,7 +403,7 @@ const Challenges = () => {
                   {challenge.isSimulator ? (
                     <button
                       onClick={() => setActiveSimulator(challenge.id)}
-                      className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-cyan-500/10 px-4 py-3 text-sm font-bold text-cyan-600 transition hover:bg-cyan-500 hover:text-slate-950 dark:text-cyan-400"
+                      className={`mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-bold transition ${accent.btn}`}
                     >
                       {t.start}
                       <ArrowRight
@@ -380,7 +414,7 @@ const Challenges = () => {
                   ) : (
                     <Link
                       to={challenge.to}
-                      className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-cyan-500 px-4 py-3 text-sm font-bold text-slate-950 transition hover:bg-cyan-400"
+                      className={`mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-bold transition ${accent.btn}`}
                     >
                       {t.start}
                       <ArrowRight

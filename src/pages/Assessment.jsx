@@ -305,10 +305,10 @@ const Assessment = () => {
           </div>
 
           {/* MIXED ASSESSMENT BANNER */}
-          <div className="mb-8 rounded-3xl border border-cyan-500/25 bg-gradient-to-br from-cyan-500/10 via-blue-500/5 to-purple-500/10 p-6 shadow-md sm:p-7">
+          <div className="mb-8 rounded-3xl border border-indigo-500/25 bg-gradient-to-br from-cyan-500/10 via-indigo-500/10 to-violet-500/10 p-6 shadow-md sm:p-7">
             <div className="flex flex-col items-start justify-between gap-5 md:flex-row md:items-center">
               <div>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-cyan-500/15 px-3 py-1 text-xs font-bold uppercase tracking-wider text-cyan-500">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-500/15 px-3 py-1 text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-300">
                   <Sparkles size={13} />
                   {t.mixedBadge}
                 </span>
@@ -329,7 +329,7 @@ const Assessment = () => {
 
               <button
                 onClick={() => startCategory(null, true)}
-                className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-cyan-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400"
+                className="kavach-btn-primary inline-flex shrink-0 items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition"
               >
                 {t.startMixed}
                 <ArrowRight size={17} />

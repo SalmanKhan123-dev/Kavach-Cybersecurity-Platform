@@ -80,7 +80,7 @@ const VideoCard = ({
 
         <button
           onClick={onClick}
-          className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-cyan-500 px-4 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400"
+          className="kavach-btn-primary mt-5 flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold transition"
         >
           <Play size={17} fill="currentColor" />
 

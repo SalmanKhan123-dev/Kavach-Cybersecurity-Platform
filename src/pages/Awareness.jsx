@@ -143,7 +143,7 @@ const Awareness = () => {
   return (
     <div className="min-h-screen">
       {/* ================= HEADER ================= */}
-      <section className="border-b border-slate-200 py-16 dark:border-slate-800">
+      <section className="cyber-grid-bg border-b border-slate-200 py-16 dark:border-slate-800">
         <div className="mx-auto max-w-7xl px-6">
           <p className="text-sm font-semibold uppercase tracking-widest text-cyan-500">
             {t.badge}
@@ -253,7 +253,7 @@ const Awareness = () => {
 
             <div className="mt-5 h-3 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 transition-all duration-700 ease-out"
+                className="h-full rounded-full bg-gradient-to-r from-cyan-400 via-sky-500 to-indigo-500 transition-all duration-700 ease-out"
                 style={{ width: `${progress}%` }}
               />
             </div>

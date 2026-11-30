@@ -380,7 +380,7 @@ const Profile = () => {
               <button
                 type="submit"
                 disabled={submitting}
-                className="mt-2 flex w-full items-center justify-center gap-2 rounded-xl bg-cyan-500 px-6 py-3.5 text-sm font-bold text-slate-950 transition hover:bg-cyan-400 disabled:opacity-50"
+                className="kavach-btn-primary mt-2 flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3.5 text-sm font-bold transition disabled:opacity-50"
               >
                 {authMode === "login" ? <LogIn size={17} /> : <UserPlus size={17} />}
                 <span>
@@ -420,7 +420,7 @@ const Profile = () => {
         <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg sm:p-8 dark:border-slate-800 dark:bg-slate-900/70">
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
             <div className="flex items-start gap-4 sm:items-center">
-              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-400 to-blue-600 text-xl font-black text-slate-950 shadow-lg shadow-cyan-500/20">
+              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-400 via-sky-500 to-indigo-600 text-xl font-black text-white shadow-lg shadow-sky-500/25">
                 {initials || <User size={28} />}
               </div>
 
