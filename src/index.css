@@ -11,8 +11,104 @@ body {
   min-width: 320px;
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
 
 * {
   box-sizing: border-box;
+}
+
+.cyber-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(6, 182, 212, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 182, 212, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.dark .cyber-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(34, 211, 238, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 211, 238, 0.05) 1px, transparent 1px);
+}
+
+@keyframes kavach-scan {
+  0% {
+    transform: translateY(-10%);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translateY(105%);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-10%);
+    opacity: 0.25;
+  }
+}
+
+@keyframes kavach-shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes kavach-pop {
+  0% {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.03);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes kavach-radar {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-kavach-scan {
+  animation: kavach-scan 2.1s ease-in-out infinite;
+}
+
+.animate-kavach-shake {
+  animation: kavach-shake 0.42s ease-in-out;
+}
+
+.animate-kavach-pop {
+  animation: kavach-pop 0.32s ease-out both;
+}
+
+.animate-kavach-radar {
+  animation: kavach-radar 4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-kavach-scan,
+  .animate-kavach-shake,
+  .animate-kavach-pop,
+  .animate-kavach-radar {
+    animation: none;
+  }
 }

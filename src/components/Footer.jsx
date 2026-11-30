@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
-import { Shield, PhoneCall } from "lucide-react";
+import { PhoneCall } from "lucide-react";
 import { useLanguage } from "../hooks/useLanguage";
 import translations from "../data/translations";
+import KavachLogo from "./KavachLogo";
 
 const Footer = () => {
   const { language } = useLanguage();
@@ -12,15 +13,10 @@ const Footer = () => {
     <footer className="border-t border-slate-200 bg-slate-100 px-6 py-10 dark:border-slate-800 dark:bg-slate-950">
       <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 md:flex-row md:items-center">
         <div>
-          <Link to="/" className="inline-flex items-center gap-2">
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-cyan-500/10 text-cyan-500">
-              <Shield size={18} />
-            </span>
-            <span className="text-lg font-bold text-slate-900 dark:text-white">
-              Kav<span className="text-cyan-500">aCh</span>
-            </span>
+          <Link to="/" className="inline-flex items-center">
+            <KavachLogo size={34} showTagline />
           </Link>
-          <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">
+          <p className="mt-2.5 text-sm text-slate-500 dark:text-slate-400">
             {isHindi
               ? "कवच — साइबर सुरक्षा जागरूकता एवं स्थानीय AI प्रशिक्षण मंच"
               : "Kavach — Bilingual Cybersecurity Awareness & Local AI Training Platform"}
@@ -39,6 +35,9 @@ const Footer = () => {
           </Link>
           <Link to="/chatbot" className="transition hover:text-cyan-500">
             {t.chatbot}
+          </Link>
+          <Link to="/profile" className="transition hover:text-cyan-500">
+            {t.profile}
           </Link>
         </div>
 

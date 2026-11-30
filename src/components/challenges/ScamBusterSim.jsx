@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   Smartphone,
   ArrowRight,
@@ -6,9 +6,13 @@ import {
   XCircle,
   RotateCcw,
   Zap,
+  Clock,
+  Flame,
 } from "lucide-react";
 import { scamBusterScenarios } from "../../data/challenges";
 import { useLanguage } from "../../hooks/useLanguage";
+
+const ROUND_SECONDS = 25;
 
 const ScamBusterSim = ({ onComplete }) => {
   const { language } = useLanguage();
@@ -17,10 +21,21 @@ const ScamBusterSim = ({ onComplete }) => {
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState(null);
   const [score, setScore] = useState(0);
+  const [streak, setStreak] = useState(0);
+  const [timerOn, setTimerOn] = useState(true);
+  const [secondsLeft, setSecondsLeft] = useState(ROUND_SECONDS);
   const [finished, setFinished] = useState(false);
 
   const scenario = scamBusterScenarios[index];
   const total = scamBusterScenarios.length;
+
+  useEffect(() => {
+    if (!timerOn || selected !== null || finished) return;
+    const interval = setInterval(() => {
+      setSecondsLeft((prev) => (prev > 0 ? prev - 1 : 0));
+    }, 1000);
+    return () => clearInterval(interval);
+  }, [timerOn, selected, finished]);
 
   const handleChoose = (optIdx) => {
     if (selected !== null) return;
@@ -28,6 +43,7 @@ const ScamBusterSim = ({ onComplete }) => {
     const nextScore = isCorrect ? score + 1 : score;
     setSelected(optIdx);
     setScore(nextScore);
+    setStreak((prev) => (isCorrect ? prev + 1 : 0));
 
     if (index === total - 1 && onComplete) {
       onComplete("scam-buster", nextScore, total);
@@ -41,19 +57,22 @@ const ScamBusterSim = ({ onComplete }) => {
     }
     setIndex((prev) => prev + 1);
     setSelected(null);
+    setSecondsLeft(ROUND_SECONDS);
   };
 
   const handleRestart = () => {
     setIndex(0);
     setSelected(null);
     setScore(0);
+    setStreak(0);
+    setSecondsLeft(ROUND_SECONDS);
     setFinished(false);
   };
 
   if (finished) {
     const pct = Math.round((score / total) * 100);
     return (
-      <div className="rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-lg dark:border-slate-800 dark:bg-slate-900/70">
+      <div className="animate-kavach-pop rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-lg dark:border-slate-800 dark:bg-slate-900/70">
         <Zap size={48} className="mx-auto text-amber-400" />
         <h3 className="mt-4 text-2xl font-black">
           {isHi ? "स्कैम डिफेंस सिमुलेशन पूरा!" : "Scam Defense Complete!"}
@@ -84,14 +103,41 @@ const ScamBusterSim = ({ onComplete }) => {
   const isCorrect = selected !== null && selected === scenario.correctIndex;
 
   return (
-    <div className="space-y-6">
-      <div className="flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
+    <div className="space-y-5">
+      <div className="flex flex-wrap items-center justify-between gap-3 text-sm text-slate-500 dark:text-slate-400">
         <span>
           {isHi ? "परिदृश्य" : "Scenario"} {index + 1} / {total}
         </span>
-        <span className="font-semibold text-cyan-500">
-          {isHi ? "स्कोर" : "Score"}: {score}
-        </span>
+
+        <div className="flex items-center gap-3">
+          {streak >= 2 && (
+            <span className="animate-kavach-pop inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2.5 py-0.5 text-xs font-bold text-amber-500">
+              <Flame size={13} />
+              {streak}x
+            </span>
+          )}
+          <button
+            type="button"
+            onClick={() => setTimerOn((prev) => !prev)}
+            className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold transition ${
+              !timerOn
+                ? "bg-slate-200 text-slate-600 dark:bg-slate-800 dark:text-slate-300"
+                : secondsLeft <= 7
+                ? "animate-pulse bg-rose-500/15 text-rose-500"
+                : "bg-cyan-500/15 text-cyan-600 dark:text-cyan-400"
+            }`}
+          >
+            <Clock size={13} />
+            {timerOn
+              ? `${secondsLeft}s`
+              : isHi
+              ? "टाइमर बंद"
+              : "Timer Paused"}
+          </button>
+          <span className="font-semibold text-cyan-500">
+            {isHi ? "स्कोर" : "Score"}: {score}
+          </span>
+        </div>
       </div>
 
       <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg dark:border-slate-800 dark:bg-slate-900/80 sm:p-8">
@@ -110,6 +156,14 @@ const ScamBusterSim = ({ onComplete }) => {
         <p className="mt-5 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm leading-7 text-slate-700 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300">
           {scenario.prompt[language]}
         </p>
+
+        {timerOn && secondsLeft === 0 && selected === null && (
+          <p className="mt-3 text-xs font-semibold text-amber-500">
+            {isHi
+              ? "दबाव समय समाप्त — याद रखें: असली जीवन में भी जल्दबाजी में निर्णय न लें, सुरक्षित विकल्प चुनें।"
+              : "Pressure clock hit 0s — take a breath and still choose the safest action."}
+          </p>
+        )}
 
         <div className="mt-6 space-y-3">
           {scenario.options[language].map((opt, idx) => {
@@ -144,8 +198,8 @@ const ScamBusterSim = ({ onComplete }) => {
           <div
             className={`mt-6 rounded-2xl border p-5 ${
               isCorrect
-                ? "border-emerald-500/30 bg-emerald-500/5"
-                : "border-rose-500/30 bg-rose-500/5"
+                ? "animate-kavach-pop border-emerald-500/30 bg-emerald-500/5"
+                : "animate-kavach-shake border-rose-500/30 bg-rose-500/5"
             }`}
           >
             <div className="flex items-start gap-3">

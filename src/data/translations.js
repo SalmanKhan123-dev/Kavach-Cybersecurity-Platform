@@ -6,23 +6,24 @@ const translations = {
       challenges: "Challenges",
       assessment: "Assessment",
       chatbot: "AI Chatbot",
+      profile: "Sign In",
     },
 
     home: {
-  badge: "CYBERSECURITY AWARENESS",
+  badge: "FREE • BILINGUAL • 100% PRIVATE AI",
 
-  title: "Stay Safe",
+  title: "Outsmart Online Scams.",
   titleHighlight: "Stay Cyber Safe.",
 
   subtitle:
-    "Learn how to recognize cyber threats, avoid online scams, and protect your personal information.",
+    "Spot fake UPI requests, OTP traps, and phishing links in minutes—through bite-sized lessons, interactive scam simulators, and a private local AI assistant.",
 
-  startLearning: "Start Learning",
-  takeAssessment: "Take Assessment",
+  startLearning: "Start Learning (Free)",
+  takeAssessment: "Check Suspicious Message",
 
-  awarenessVideos: "Awareness Videos",
-  cyberChallenges: "Cyber Challenges",
-  languages: "Languages",
+  awarenessVideos: "Short Lessons",
+  cyberChallenges: "Real Scenarios",
+  languages: "EN & हिन्दी",
 
   featuresBadge: "LEARN • PRACTICE • PROTECT",
   featuresTitle: "Build your cyber awareness",
@@ -188,23 +189,24 @@ const translations = {
       challenges: "चुनौतियाँ",
       assessment: "मूल्यांकन",
       chatbot: "AI चैटबॉट",
+      profile: "साइन इन",
     },
 
     home: {
-  badge: "साइबर सुरक्षा जागरूकता",
+  badge: "निःशुल्क • द्विभाषी • 100% निजी AI",
 
-  title: "सुरक्षित रहें",
-  titleHighlight: "साइबर सुरक्षित रहें।",
+  title: "ऑनलाइन स्कैम पहचानें।",
+  titleHighlight: "डिजिटल रूप से सुरक्षित रहें।",
 
   subtitle:
-    "साइबर खतरों को पहचानना, ऑनलाइन धोखाधड़ी से बचना और अपनी व्यक्तिगत जानकारी को सुरक्षित रखना सीखें।",
+    "कुछ ही मिनटों में नकली UPI अनुरोध, OTP जाल और फ़िशिंग लिंक पहचानना सीखें—आसान वीडियो, इंटरैक्टिव सिम्युलेटर और निजी स्थानीय AI सहायक के साथ।",
 
   startLearning: "सीखना शुरू करें",
-  takeAssessment: "मूल्यांकन दें",
+  takeAssessment: "संदिग्ध संदेश जांचें",
 
-  awarenessVideos: "जागरूकता वीडियो",
-  cyberChallenges: "साइबर चुनौतियाँ",
-  languages: "भाषाएँ",
+  awarenessVideos: "आसान पाठ",
+  cyberChallenges: "अभ्यास परिदृश्य",
+  languages: "EN और हिन्दी",
 
   featuresBadge: "सीखें • अभ्यास करें • सुरक्षित रहें",
   featuresTitle: "अपनी साइबर जागरूकता बढ़ाएँ",

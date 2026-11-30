@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 
 import assessmentCategories from "../data/questions";
+import { categoryDescriptions } from "../data/homeContent";
 import { useLanguage } from "../hooks/useLanguage";
 import translations from "../data/translations";
 import {
@@ -373,11 +374,16 @@ const Assessment = () => {
                     )}
                   </div>
 
-                  <h2 className="mt-5 text-lg font-bold group-hover:text-cyan-500 transition">
+                  <h2 className="mt-5 text-lg font-bold transition group-hover:text-cyan-500">
                     {category.name[language]}
                   </h2>
-                  <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">
-                    {countForDiff} {t.questions}
+                  {categoryDescriptions[category.id] && (
+                    <p className="mt-2 text-xs leading-5 text-slate-500 dark:text-slate-400">
+                      {categoryDescriptions[category.id][language]}
+                    </p>
+                  )}
+                  <p className="mt-3 text-xs font-semibold text-cyan-600 dark:text-cyan-400">
+                    {countForDiff} {t.questions} →
                   </p>
                 </button>
               );

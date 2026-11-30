@@ -381,3 +381,208 @@ export const mfaQuestions = [
     },
   },
 ];
+
+export const urlQrScenarios = [
+  {
+    id: "url-1",
+    kind: "url",
+    context: {
+      en: "SMS Link: 'Update SBI KYC immediately'",
+      hi: "SMS लिंक: 'तुरंत SBI KYC अपडेट करें'",
+    },
+    protocol: "https://",
+    subdomain: "onlinesbi.sbi.co.in.",
+    rootDomain: "kyc-portal-verify.xyz",
+    path: "/auth/pan-update",
+    isTrap: true,
+    clue: {
+      en: "Subdomain Spoofing: 'onlinesbi.sbi.co.in' is just a fake prefix—the real owner before '/' is 'kyc-portal-verify.xyz'!",
+      hi: "सबडोमेन धोखा: 'onlinesbi.sbi.co.in' केवल एक नकली उपसर्ग है—'/' से पहले असली डोमेन 'kyc-portal-verify.xyz' है!",
+    },
+  },
+  {
+    id: "url-2",
+    kind: "url",
+    context: {
+      en: "Browser Bookmark: 'Check Aadhaar Appointment'",
+      hi: "ब्राउज़र बुकमार्क: 'आधार अपॉइंटमेंट जांचें'",
+    },
+    protocol: "https://",
+    subdomain: "appointments.",
+    rootDomain: "uidai.gov.in",
+    path: "/bookappointment.aspx",
+    isTrap: false,
+    clue: {
+      en: "Verified Official Domain: HTTPS + official Indian government root domain 'uidai.gov.in'.",
+      hi: "सत्यापित आधिकारिक डोमेन: HTTPS और भारत सरकार का आधिकारिक '.gov.in' रूट डोमेन 'uidai.gov.in'।",
+    },
+  },
+  {
+    id: "url-3",
+    kind: "qr",
+    context: {
+      en: "Parking Meter Payment Sticker",
+      hi: "पार्किंग मीटर भुगतान QR स्टिकर",
+    },
+    qrMerchantName: "QUICK-CASH-991@ybl (Pasted sticker over original QR)",
+    qrNote: {
+      en: "A shiny new QR sticker is pasted unevenly over the faded metal sign, asking Rs. 500 'deposit'.",
+      hi: "पुराने धातु बोर्ड के ऊपर एक नया चमकदार QR स्टिकर चिपका है और ₹500 'डिपॉजिट' मांग रहा है।",
+    },
+    isTrap: true,
+    clue: {
+      en: "Tampered Quishing Sticker: Scammers paste their own UPI QR sticker over public parking, EV charger, and café menus.",
+      hi: "बदला हुआ QR स्टिकर (Quishing): ठग पब्लिक पार्किंग और दुकान के असली QR के ऊपर अपना स्टिकर चिपका देते हैं।",
+    },
+  },
+  {
+    id: "url-4",
+    kind: "url",
+    context: {
+      en: "Email Button: 'Verify PayPal Billing'",
+      hi: "ईमेल बटन: 'PayPal बिलिंग सत्यापित करें'",
+    },
+    protocol: "http://",
+    subdomain: "secure.",
+    rootDomain: "xn--pypal-4ve.com",
+    path: "/billing/card",
+    isTrap: true,
+    clue: {
+      en: "Punycode Homograph + HTTP: 'xn--' reveals hidden lookalike Unicode characters pretending to be PayPal over unencrypted HTTP.",
+      hi: "Punycode होमोग्राफ़ + HTTP: 'xn--' छिपे हुए नकली अक्षरों को दर्शाता है जो असुरक्षित HTTP पर PayPal की नकल कर रहे हैं।",
+    },
+  },
+  {
+    id: "url-5",
+    kind: "url",
+    context: {
+      en: "Direct Address: 'Check Cybercrime Portal'",
+      hi: "सीधा पता: 'साइबर अपराध पोर्टल'",
+    },
+    protocol: "https://",
+    subdomain: "",
+    rootDomain: "cybercrime.gov.in",
+    path: "/",
+    isTrap: false,
+    clue: {
+      en: "Legitimate Portal: Official Government of India cybercrime reporting portal over HTTPS.",
+      hi: "असली पोर्टल: भारत सरकार का आधिकारिक साइबर अपराध रिपोर्टिंग पोर्टल (HTTPS)।",
+    },
+  },
+];
+
+export const threatBlitzCards = [
+  {
+    id: "blitz-1",
+    source: "SMS",
+    text: {
+      en: "Your electricity will be cut tonight at 9 PM. Call +91-88XXX and pay via APK link.",
+      hi: "आज रात 9 बजे आपकी बिजली काट दी जाएगी। +91-88XXX पर कॉल करें और APK लिंक से भुगतान करें।",
+    },
+    isThreat: true,
+    reason: {
+      en: "Classic electricity-disconnection panic + malicious APK lure.",
+      hi: "बिजली कटने की झूठी धमकी और खतरनाक APK फ़ाइल का जाल।",
+    },
+  },
+  {
+    id: "blitz-2",
+    source: "Wi-Fi",
+    text: {
+      en: "Pop-up on 'Free_Airport_5G': Please sign in with your Gmail password to unlock free internet.",
+      hi: "'Free_Airport_5G' पर पॉप-अप: मुफ्त इंटरनेट के लिए अपने Gmail पासवर्ड से लॉगिन करें।",
+    },
+    isThreat: true,
+    reason: {
+      en: "Evil Twin Wi-Fi credential harvester—never enter Google/bank passwords into Wi-Fi portals.",
+      hi: "ईविल ट्विन Wi-Fi पासवर्ड चोरी—Wi-Fi पोर्टल पर कभी Gmail पासवर्ड न डालें।",
+    },
+  },
+  {
+    id: "blitz-3",
+    source: "Authenticator App",
+    text: {
+      en: "You clicked 'Sign in' on your own laptop and entered your 6-digit TOTP code from Google Authenticator.",
+      hi: "आपने अपने लैपटॉप पर स्वयं 'Sign in' किया और Google Authenticator का 6-अंकीय कोड डाला।",
+    },
+    isThreat: false,
+    reason: {
+      en: "Safe: self-initiated login using an authenticator app on the real website.",
+      hi: "सुरक्षित: स्वयं द्वारा शुरू किया गया लॉगिन और ऑथेंटिकेटर ऐप का उपयोग।",
+    },
+  },
+  {
+    id: "blitz-4",
+    source: "USB Drive",
+    text: {
+      en: "You found an unlabeled USB stick labeled 'Salary_Bonus_2026' in the office parking lot.",
+      hi: "ऑफिस पार्किंग में 'Salary_Bonus_2026' लिखी हुई एक लावारिस USB ड्राइव मिली।",
+    },
+    isThreat: true,
+    reason: {
+      en: "USB Baiting / BadUSB trap—hand it to IT security, never plug it in.",
+      hi: "USB बेटिंग / BadUSB जाल—इसे कभी कंप्यूटर में न लगाएं, IT सुरक्षा को दें।",
+    },
+  },
+  {
+    id: "blitz-5",
+    source: "MFA Push",
+    text: {
+      en: "At 2:15 AM while sleeping, your phone buzzes 6 times with 'Approve Login Request?'.",
+      hi: "रात 2:15 बजे सोते समय फोन पर 6 बार 'Approve Login Request?' पॉप-अप आता है।",
+    },
+    isThreat: true,
+    reason: {
+      en: "MFA Fatigue attack—someone already has your password. Deny and reset immediately!",
+      hi: "MFA फ़टीग अटैक—किसी को आपका पासवर्ड मिल गया है। तुरंत Deny करें और पासवर्ड बदलें!",
+    },
+  },
+  {
+    id: "blitz-6",
+    source: "Official Bank App",
+    text: {
+      en: "Inside your installed bank app, you check your own statement showing a Rs. 500 UPI debit you just made.",
+      hi: "अपने आधिकारिक बैंक ऐप के अंदर आप अभी किए गए ₹500 UPI भुगतान का विवरण देखते हैं।",
+    },
+    isThreat: false,
+    reason: {
+      en: "Safe: verifying your own transactions inside the official bank app.",
+      hi: "सुरक्षित: आधिकारिक बैंक ऐप में अपने स्वयं के लेनदेन की जांच।",
+    },
+  },
+  {
+    id: "blitz-7",
+    source: "WhatsApp",
+    text: {
+      en: "Friend's hacked account messages: 'Bro urgent hospital need Rs. 8,000 on this new number right now!'",
+      hi: "दोस्त के हैक खाते से मैसेज: 'भाई अस्पताल में बहुत जरूरी है, अभी इस नए नंबर पर ₹8,000 भेजो!'",
+    },
+    isThreat: true,
+    reason: {
+      en: "Account takeover impersonation—always call your friend's real number before sending money.",
+      hi: "अकाउंट हैक धोखा—पैसे भेजने से पहले हमेशा दोस्त के असली नंबर पर कॉल करके आवाज से पुष्टि करें।",
+    },
+  },
+  {
+    id: "blitz-8",
+    source: "OS Update",
+    text: {
+      en: "Official Windows Settings / Phone System Update prompts to install tonight's monthly security patch.",
+      hi: "आधिकारिक Windows सेटिंग्स / फोन सिस्टम अपडेट मासिक सुरक्षा पैच इंस्टॉल करने को कहता है।",
+    },
+    isThreat: false,
+    reason: {
+      en: "Safe: keeping OS security patches updated closes known attacker exploits.",
+      hi: "सुरक्षित: आधिकारिक सिस्टम अपडेट इंस्टॉल करने से ज्ञात सुरक्षा खामियां ठीक होती हैं।",
+    },
+  },
+];
+
+export const CHALLENGE_SIMULATORS_LIST = [
+  { id: "phishing-inbox", en: "Phishing Inbox Lab", hi: "फ़िशिंग इनबॉक्स लैब" },
+  { id: "scam-buster", en: "UPI & OTP Scam Lab", hi: "UPI व OTP स्कैम लैब" },
+  { id: "url-detective", en: "URL & QR X-Ray Lab", hi: "URL व QR एक्स-रे लैब" },
+  { id: "live-threat-radar", en: "45s Live Threat Blitz", hi: "45-सेकंड लाइव थ्रेट ब्लिट्ज़" },
+  { id: "account-shield", en: "Password & MFA Lab", hi: "पासवर्ड व MFA लैब" },
+];
+

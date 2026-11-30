@@ -1,5 +1,21 @@
 import { useEffect, useState } from "react";
-import { Search, X, CheckCircle2 } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Search, X, CheckCircle2, ArrowRight } from "lucide-react";
+
+const VIDEO_CATEGORY_TO_ASSESSMENT = {
+  "OTP Fraud": "otp-banking",
+  "Banking Fraud": "otp-banking",
+  "UPI Fraud": "upi",
+  Passwords: "passwords",
+  "Social Engineering": "social-engineering",
+  "Fake Websites": "fake-websites",
+  "Shopping Fraud": "online-shopping",
+  "Network Security": "public-wifi",
+  "Job Scams": "job-scams",
+  "QR Scams": "qr-scams",
+  "Social Media": "social-media",
+  Malware: "phishing",
+};
 import videos from "../data/videos";
 import VideoCard from "../components/VideoCard";
 import { useLanguage } from "../hooks/useLanguage";
@@ -396,6 +412,20 @@ const Awareness = () => {
                     {t.complete}
                   </button>
                 )}
+
+                <Link
+                  to={`/assessment?category=${
+                    VIDEO_CATEGORY_TO_ASSESSMENT[selectedVideo.category] ||
+                    "phishing"
+                  }`}
+                  onClick={() => setSelectedVideo(null)}
+                  className="ml-auto inline-flex items-center gap-1.5 rounded-xl border border-cyan-500/30 bg-cyan-500/10 px-4 py-2.5 text-xs font-bold text-cyan-600 transition hover:bg-cyan-500 hover:text-slate-950 dark:text-cyan-400"
+                >
+                  {language === "hi"
+                    ? "इस विषय का क्विज़ दें"
+                    : "Test This Topic"}
+                  <ArrowRight size={14} />
+                </Link>
               </div>
             </div>
           </div>

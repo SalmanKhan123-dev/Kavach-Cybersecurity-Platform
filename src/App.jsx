@@ -9,6 +9,7 @@ const Awareness = lazy(() => import("./pages/Awareness"));
 const Challenges = lazy(() => import("./pages/Challenges"));
 const Assessment = lazy(() => import("./pages/Assessment"));
 const Chatbot = lazy(() => import("./pages/Chatbot"));
+const Profile = lazy(() => import("./pages/Profile"));
 
 const PageLoader = () => (
   <div className="flex min-h-[60vh] items-center justify-center">
@@ -30,6 +31,7 @@ const App = () => {
               <Route path="/challenges" element={<Challenges />} />
               <Route path="/assessment" element={<Assessment />} />
               <Route path="/chatbot" element={<Chatbot />} />
+              <Route path="/profile" element={<Profile />} />
             </Routes>
           </Suspense>
         </main>

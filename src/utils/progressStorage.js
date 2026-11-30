@@ -1,4 +1,6 @@
-const STORAGE_KEY = "kavach_progress_v1";
+const GUEST_STORAGE_KEY = "kavach_progress_v1";
+const USER_STORAGE_PREFIX = "kavach_progress_user_";
+const ACTIVE_USER_KEY = "kavach_active_user_v1";
 const LEGACY_VIDEOS_KEY = "completedVideos";
 export const PROGRESS_EVENT = "kavach-progress-updated";
 
@@ -11,13 +13,32 @@ const DEFAULT_PROGRESS = {
 const hasStorage = () =>
   typeof window !== "undefined" && Boolean(window.localStorage);
 
-export const readProgress = () => {
+const getActiveStorageKey = (explicitUserId = undefined) => {
+  if (explicitUserId) return `${USER_STORAGE_PREFIX}${explicitUserId}`;
+  if (explicitUserId === null) return GUEST_STORAGE_KEY;
+  if (!hasStorage()) return GUEST_STORAGE_KEY;
+  try {
+    const activeId = window.localStorage.getItem(ACTIVE_USER_KEY);
+    return activeId ? `${USER_STORAGE_PREFIX}${activeId}` : GUEST_STORAGE_KEY;
+  } catch {
+    return GUEST_STORAGE_KEY;
+  }
+};
+
+const hasAnyProgress = (prog) =>
+  prog.completedVideos.length > 0 ||
+  Object.keys(prog.assessments).length > 0 ||
+  Object.keys(prog.challenges).length > 0;
+
+export const readProgress = (explicitUserId = undefined) => {
   if (!hasStorage()) {
     return { ...DEFAULT_PROGRESS };
   }
 
+  const key = getActiveStorageKey(explicitUserId);
+
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw = window.localStorage.getItem(key);
     if (raw) {
       const parsed = JSON.parse(raw);
       return {
@@ -33,6 +54,31 @@ export const readProgress = () => {
             ? parsed.challenges
             : {},
       };
+    }
+
+    // If newly logged-in user has no saved profile progress yet, inherit guest progress
+    if (key !== GUEST_STORAGE_KEY) {
+      const guestRaw = window.localStorage.getItem(GUEST_STORAGE_KEY);
+      if (guestRaw) {
+        const guestParsed = JSON.parse(guestRaw);
+        const inherited = {
+          completedVideos: Array.isArray(guestParsed.completedVideos)
+            ? guestParsed.completedVideos
+            : [],
+          assessments:
+            guestParsed.assessments && typeof guestParsed.assessments === "object"
+              ? guestParsed.assessments
+              : {},
+          challenges:
+            guestParsed.challenges && typeof guestParsed.challenges === "object"
+              ? guestParsed.challenges
+              : {},
+        };
+        if (hasAnyProgress(inherited)) {
+          window.localStorage.setItem(key, JSON.stringify(inherited));
+          return inherited;
+        }
+      }
     }
 
     // Migrate legacy completedVideos key if present
@@ -51,10 +97,23 @@ export const readProgress = () => {
   }
 };
 
+export const syncProgressAfterAuthChange = () => {
+  const current = readProgress();
+  if (hasStorage()) {
+    try {
+      window.dispatchEvent(new CustomEvent(PROGRESS_EVENT, { detail: current }));
+    } catch {
+      // Ignore dispatch error
+    }
+  }
+  return current;
+};
+
 export const writeProgress = (nextProgress) => {
   if (!hasStorage()) return;
+  const key = getActiveStorageKey();
   try {
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(nextProgress));
+    window.localStorage.setItem(key, JSON.stringify(nextProgress));
     window.localStorage.setItem(
       LEGACY_VIDEOS_KEY,
       JSON.stringify(nextProgress.completedVideos || [])
@@ -146,7 +205,7 @@ export const resetAllProgress = () => {
 
 export const computeReadinessSummary = (
   progress,
-  { totalVideos = 12, totalCategories = 11, totalChallenges = 3 } = {}
+  { totalVideos = 12, totalCategories = 11, totalChallenges = 5 } = {}
 ) => {
   const videosDone = progress.completedVideos.length;
   const videoRatio = totalVideos > 0 ? Math.min(videosDone / totalVideos, 1) : 0;

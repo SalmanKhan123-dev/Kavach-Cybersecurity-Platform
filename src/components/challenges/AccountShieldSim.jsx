@@ -35,8 +35,27 @@ function evaluatePassword(pw) {
 
   const passedCount = Object.values(checks).filter(Boolean).length;
   const score = Math.round((passedCount / 4) * 100);
-  return { checks, passedCount, score };
+  const crackTier =
+    pw.length === 0
+      ? "empty"
+      : score === 100
+      ? "centuries"
+      : score >= 75
+      ? "years"
+      : score >= 50
+      ? "hours"
+      : "instant";
+
+  return { checks, passedCount, score, crackTier };
 }
+
+const CRACK_LABELS = {
+  empty: { en: "Enter a sample passphrase", hi: "नमूना पासफ़्रेज़ लिखें" },
+  instant: { en: "Cracked in seconds", hi: "कुछ सेकंड में टूट सकता है" },
+  hours: { en: "Cracked in hours/days", hi: "कुछ घंटों/दिनों में टूट सकता है" },
+  years: { en: "Strong — years to crack", hi: "मजबूत — कई वर्ष लगेंगे" },
+  centuries: { en: "Fortress — centuries to crack", hi: "अभेद्य — सदियां लगेंगी" },
+};
 
 const AccountShieldSim = ({ onComplete }) => {
   const { language } = useLanguage();
@@ -126,9 +145,26 @@ const AccountShieldSim = ({ onComplete }) => {
           </button>
         </div>
 
-        <div className="mt-4 h-2.5 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+        <div className="mt-4 flex items-center justify-between text-xs font-semibold">
+          <span className="text-slate-500 dark:text-slate-400">
+            {isHi ? "अनुमानित सुरक्षा स्तर:" : "Estimated Crack Resistance:"}
+          </span>
+          <span
+            className={
+              pwAnalysis.score >= 75
+                ? "text-emerald-500"
+                : pwAnalysis.score >= 50
+                ? "text-amber-500"
+                : "text-rose-500"
+            }
+          >
+            {CRACK_LABELS[pwAnalysis.crackTier][language]}
+          </span>
+        </div>
+
+        <div className="mt-2 h-2.5 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
           <div
-            className={`h-full rounded-full transition-all duration-300 ${
+            className={`h-full rounded-full transition-all duration-500 ${
               pwAnalysis.score >= 75
                 ? "bg-emerald-500"
                 : pwAnalysis.score >= 50

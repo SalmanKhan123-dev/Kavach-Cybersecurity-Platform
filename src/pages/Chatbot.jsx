@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from "react";
+import { useSearchParams } from "react-router-dom";
 import {
   Bot,
   Sparkles,
@@ -13,6 +14,7 @@ import {
   AlertCircle,
   ShieldAlert,
   Link2,
+  PhoneCall,
 } from "lucide-react";
 import { useLanguage } from "../hooks/useLanguage";
 import translations from "../data/translations";
@@ -61,7 +63,21 @@ const Chatbot = () => {
   const isHindi = language === "hi";
   const t = translations[language]?.chatbot || translations.en.chatbot;
 
-  const [activeTab, setActiveTab] = useState("chat");
+  const [searchParams, setSearchParams] = useSearchParams();
+  const activeTab =
+    searchParams.get("tab") === "analyzer" ? "analyzer" : "chat";
+  const isEmergencyPrompt = searchParams.get("prompt") === "emergency";
+
+  const switchTab = (nextTab) => {
+    const nextParams = new URLSearchParams(searchParams);
+    if (nextTab === "analyzer") {
+      nextParams.set("tab", "analyzer");
+    } else {
+      nextParams.delete("tab");
+    }
+    setSearchParams(nextParams, { replace: true });
+  };
+
   const [serverOnline, setServerOnline] = useState(false);
   const [checkingServer, setCheckingServer] = useState(true);
   const [sessionId] = useState(() => getOrCreateSessionId());
@@ -334,7 +350,7 @@ const Chatbot = () => {
           <div className="flex items-center gap-2">
             <div className="flex rounded-xl border border-slate-200 bg-slate-100 p-1 dark:border-slate-800 dark:bg-slate-950">
               <button
-                onClick={() => setActiveTab("chat")}
+                onClick={() => switchTab("chat")}
                 className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
                   activeTab === "chat"
                     ? "bg-white text-cyan-600 shadow-sm dark:bg-slate-800 dark:text-cyan-400"
@@ -346,7 +362,7 @@ const Chatbot = () => {
               </button>
 
               <button
-                onClick={() => setActiveTab("analyzer")}
+                onClick={() => switchTab("analyzer")}
                 className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
                   activeTab === "analyzer"
                     ? "bg-white text-cyan-600 shadow-sm dark:bg-slate-800 dark:text-cyan-400"
@@ -387,6 +403,34 @@ const Chatbot = () => {
               className="ml-3 shrink-0 rounded-lg border border-amber-500/30 bg-amber-500/20 px-2.5 py-1 text-[11px] font-semibold text-amber-800 transition hover:bg-amber-500/30 dark:text-amber-200"
             >
               {isHindi ? "पुनः प्रयास करें" : "Retry"}
+            </button>
+          </div>
+        )}
+
+        {/* EMERGENCY ACTION BANNER WHEN DEEP-LINKED */}
+        {isEmergencyPrompt && activeTab === "chat" && (
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-3 text-xs text-rose-700 dark:text-rose-200">
+            <div className="flex items-start gap-2.5">
+              <PhoneCall size={17} className="mt-0.5 shrink-0 text-rose-500" />
+              <div>
+                <p className="font-bold">
+                  {isHindi
+                    ? "आपातकालीन कदम: Wi-Fi बंद करें, सुरक्षित डिवाइस से पासवर्ड बदलें, बैंक को कॉल करें और 1930 (cybercrime.gov.in) पर रिपोर्ट करें।"
+                    : "Immediate steps: Disconnect Wi-Fi, reset passwords from a trusted device, call your bank, and report at 1930 / cybercrime.gov.in."}
+                </p>
+              </div>
+            </div>
+            <button
+              onClick={() =>
+                handleSend(
+                  isHindi
+                    ? "मैंने संदिग्ध लिंक खोला और पासवर्ड डाल दिया अब क्या करूँ?"
+                    : "I clicked a suspicious link and typed my password what do I do?"
+                )
+              }
+              className="shrink-0 rounded-lg bg-rose-500 px-3 py-1.5 text-xs font-bold text-white transition hover:bg-rose-600"
+            >
+              {isHindi ? "विस्तृत कदम पाएं" : "Get Full Steps"}
             </button>
           </div>
         )}
@@ -576,19 +620,44 @@ const Chatbot = () => {
               />
 
               <div className="flex flex-wrap items-center justify-between gap-3">
-                <button
-                  type="button"
-                  onClick={() =>
-                    setAnalyzerText(
-                      "From: billing@paypa1-security.xyz\nSubject: URGENT: Your account has been suspended within 24 hours!\nPlease download identity-verification.zip or open http://paypa1-security.xyz/verify immediately."
-                    )
-                  }
-                  className="text-xs text-cyan-600 hover:underline dark:text-cyan-400"
-                >
-                  {isHindi
-                    ? "नमूना फ़िशिंग ईमेल लोड करें"
-                    : "Load sample phishing message"}
-                </button>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                    {isHindi ? "नमूने:" : "Try sample:"}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setAnalyzerText(
+                        "From: billing@paypa1-security.xyz\nSubject: URGENT: Your account has been suspended within 24 hours!\nPlease download identity-verification.zip or open http://paypa1-security.xyz/verify immediately."
+                      )
+                    }
+                    className="rounded-lg border border-rose-500/30 bg-rose-500/10 px-2.5 py-1 text-xs font-medium text-rose-600 transition hover:bg-rose-500/20 dark:text-rose-400"
+                  >
+                    {isHindi ? "फ़िशिंग ईमेल" : "Phishing Email"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setAnalyzerText(
+                        "Dear customer, your KYC is expired. Download QuickSupport or enter OTP at https://bit.ly/3xBankKYC immediately or account will be blocked."
+                      )
+                    }
+                    className="rounded-lg border border-amber-500/30 bg-amber-500/10 px-2.5 py-1 text-xs font-medium text-amber-600 transition hover:bg-amber-500/20 dark:text-amber-400"
+                  >
+                    {isHindi ? "नकली KYC SMS" : "Fake KYC SMS"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setAnalyzerText(
+                        "Security alert from GitHub: Dependabot weekly digest is ready in your repository security tab. No password or payment action required."
+                      )
+                    }
+                    className="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-xs font-medium text-emerald-600 transition hover:bg-emerald-500/20 dark:text-emerald-400"
+                  >
+                    {isHindi ? "सुरक्षित अलर्ट" : "Safe Alert"}
+                  </button>
+                </div>
 
                 <button
                   onClick={handleInspect}
